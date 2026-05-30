@@ -10,7 +10,6 @@ type Combo = {
   price: string;
   description: string;
   image: string;
-  featured?: boolean;
 };
 
 const combos: Combo[] = [
@@ -46,7 +45,6 @@ const combos: Combo[] = [
     description:
       "Thăn bò Wagyu A5 vân mỡ tuyệt mỹ kết hợp hải sản cao cấp đánh bắt trong ngày.",
     image: images.menuOverviewCombo,
-    featured: true,
   },
   {
     name: "Mộc Tương Phùng",
@@ -148,11 +146,7 @@ export default function ComboSection() {
         {combos.map((combo) => (
           <article
             key={combo.name}
-            className={`group snap-start shrink-0 w-[280px] md:w-[calc((100%-72px)/4)] flex flex-col rounded-3xl overflow-hidden border transition-all duration-500 ${
-              combo.featured
-                ? "bg-primary border-primary shadow-2xl"
-                : "bg-surface border-border-subtle/40 shadow-lg hover:shadow-2xl hover:-translate-y-1"
-            }`}
+            className="group snap-start shrink-0 w-[280px] md:w-[calc((100%-72px)/4)] flex flex-col rounded-3xl overflow-hidden border border-primary bg-primary shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-500"
           >
             <figure className="relative aspect-[4/3] overflow-hidden">
               <img
@@ -166,44 +160,22 @@ export default function ComboSection() {
                   {combo.tag}
                 </span>
               )}
-              <span
-                className={`absolute bottom-4 left-4 px-3 py-1 text-[10px] font-bold uppercase tracking-wider rounded-full backdrop-blur-md ${
-                  combo.featured
-                    ? "bg-white/15 text-white"
-                    : "bg-primary/80 text-white"
-                }`}
-              >
+              <span className="absolute bottom-4 left-4 px-3 py-1 text-[10px] font-bold uppercase tracking-wider rounded-full backdrop-blur-md bg-white/15 text-white">
                 {combo.serves}
               </span>
             </figure>
 
             <div className="p-6 flex flex-col flex-1">
-              <h3
-                className={`text-xl font-bold mb-2 tracking-tight ${
-                  combo.featured ? "text-white" : "text-primary"
-                }`}
-              >
+              <h3 className="text-xl font-bold mb-2 tracking-tight text-white">
                 {combo.name}
               </h3>
-              <p
-                className={`text-sm leading-relaxed mb-5 flex-1 ${
-                  combo.featured ? "text-white/70" : "text-secondary"
-                }`}
-              >
+              <p className="text-sm leading-relaxed mb-5 flex-1 text-white/70">
                 {combo.description}
               </p>
 
-              <div
-                className={`flex items-center justify-between gap-3 pt-4 border-t ${
-                  combo.featured ? "border-white/15" : "border-border-subtle/40"
-                }`}
-              >
+              <div className="flex items-center justify-between gap-3 pt-4 border-t border-white/15">
                 <div>
-                  <span
-                    className={`block text-[10px] uppercase tracking-widest mb-0.5 ${
-                      combo.featured ? "text-white/50" : "text-secondary"
-                    }`}
-                  >
+                  <span className="block text-[10px] uppercase tracking-widest mb-0.5 text-white/50">
                     Chỉ từ
                   </span>
                   <strong className="text-accent-rust font-bold text-xl">
@@ -213,11 +185,7 @@ export default function ComboSection() {
                 <button
                   type="button"
                   aria-label={`Đặt ${combo.name}`}
-                  className={`flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold transition-all active:scale-95 ${
-                    combo.featured
-                      ? "bg-accent-rust text-white hover:bg-accent-rust-dark"
-                      : "bg-primary text-white hover:bg-accent-rust"
-                  }`}
+                  className="flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold transition-all active:scale-95 bg-accent-rust text-white hover:bg-accent-rust-dark"
                 >
                   <svg
                     className="w-4 h-4"
