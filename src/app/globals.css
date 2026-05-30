@@ -1,26 +1,87 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: #002a25;
+  --color-primary-light: #00423b;
+  --color-primary-container: #78aea5;
+  --color-on-primary: #ffffff;
+
+  --color-accent-rust: #b56a2d;
+  --color-accent-rust-dark: #8f4f1a;
+  --color-accent-gold: #d9a15b;
+
+  --color-surface: #fff8f5;
+  --color-surface-container: #f5ece7;
+  --color-surface-dim: #efe6e2;
+  --color-surface-taupe: #e9e1dc;
+
+  --color-on-surface: #1e1b18;
+  --color-secondary: #615e57;
+  --color-outline: #707977;
+  --color-outline-variant: #bfc9c5;
+  --color-border-subtle: #bfc9c5;
+
+  --font-display: "Be Vietnam Pro", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+
+  --spacing-section: 120px;
+  --spacing-margin-mobile: 20px;
+  --spacing-margin-desktop: 64px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-accent-rust);
+  color: white;
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 42, 37, 0.95) 0%,
+    rgba(0, 42, 37, 0.4) 50%,
+    rgba(0, 42, 37, 0.1) 100%
+  );
+}
+
+.card-overlay {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 42, 37, 0.9) 0%,
+    rgba(0, 42, 37, 0.3) 60%,
+    transparent 100%
+  );
+}
+
+.fire-glow {
+  box-shadow: 0 0 50px rgba(219, 148, 95, 0.15);
+}
+
+.sticky-tabs::-webkit-scrollbar {
+  display: none;
+}
+.sticky-tabs {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
 }
