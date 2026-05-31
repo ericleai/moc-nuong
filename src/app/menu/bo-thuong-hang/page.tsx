@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import MenuNav from "@/components/menu/MenuNav";
 import BeefSection from "@/components/menu/BeefSection";
 
 export const metadata: Metadata = {
@@ -10,9 +9,6 @@ export const metadata: Metadata = {
 
 export default function BeefPage() {
   return (
-    <>
-      <MenuNav />
-      <BeefSection />
-    </>
+    <BeefSection />
   );
 }

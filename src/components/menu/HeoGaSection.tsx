@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
 import DishCarousel from "@/components/menu/DishCarousel";
+import MenuNav from "@/components/menu/MenuNav";
 import { heoGaDishes } from "@/lib/menuData";
 
 export default function HeoGaSection() {
@@ -9,7 +10,7 @@ export default function HeoGaSection() {
       <section
         id="heo-ga"
         aria-label="Heo và gà nướng than hoa Mộc Nướng"
-        className="bg-primary text-white overflow-hidden scroll-mt-40"
+        className="bg-primary text-white scroll-mt-40"
       >
         {/* Cinematic Hero */}
         <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
@@ -49,6 +50,8 @@ export default function HeoGaSection() {
             </div>
           </div>
         </header>
+
+        <MenuNav />
 
         <div className="max-w-[1440px] mx-auto px-5 md:px-16 py-[var(--spacing-section)] space-y-24 md:space-y-32">
           {/* Đại Tiệc Heo & Gà — Featured Banner */}

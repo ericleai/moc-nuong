@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
 import DishCarousel from "@/components/menu/DishCarousel";
+import MenuNav from "@/components/menu/MenuNav";
 import { hotpotDishes, vegDishes } from "@/lib/menuData";
 
 export default function RauLauSection() {
@@ -9,7 +10,7 @@ export default function RauLauSection() {
       <section
         id="rau-lau"
         aria-label="Rau xanh và lẩu nóng Mộc Nướng"
-        className="bg-primary text-white overflow-hidden scroll-mt-40"
+        className="bg-primary text-white scroll-mt-40"
       >
         {/* Cinematic Hero */}
         <header className="relative h-[70vh] md:h-[80vh] w-full flex items-center overflow-hidden">
@@ -42,6 +43,8 @@ export default function RauLauSection() {
             </div>
           </div>
         </header>
+
+        <MenuNav />
 
         <div className="max-w-[1440px] mx-auto px-5 md:px-16 py-[var(--spacing-section)] space-y-24 md:space-y-32">
           {/* Tinh Hoa Nồi Lẩu — slider đầy đủ */}

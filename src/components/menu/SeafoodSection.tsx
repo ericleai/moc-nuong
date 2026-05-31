@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
 import DishCarousel from "@/components/menu/DishCarousel";
+import MenuNav from "@/components/menu/MenuNav";
 import { seafoodDishes } from "@/lib/menuData";
 
 export default function SeafoodSection() {
@@ -8,7 +9,7 @@ export default function SeafoodSection() {
     <section
       id="hai-san"
       aria-label="Hải sản và món nóng Mộc Nướng"
-      className="bg-primary text-white overflow-hidden scroll-mt-40"
+      className="bg-primary text-white scroll-mt-40"
     >
       {/* Immersive Seafood Hero */}
       <div className="relative h-[60vh] md:h-[80vh] w-full flex items-center overflow-hidden">
@@ -40,6 +41,8 @@ export default function SeafoodSection() {
           </div>
         </div>
       </div>
+
+      <MenuNav />
 
       <div className="max-w-[1440px] mx-auto px-5 md:px-16 py-[var(--spacing-section)] space-y-24">
         {/* Featured Seafood Platter */}

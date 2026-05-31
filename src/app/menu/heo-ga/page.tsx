@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import MenuNav from "@/components/menu/MenuNav";
 import HeoGaSection from "@/components/menu/HeoGaSection";
 
 export const metadata: Metadata = {
@@ -10,9 +9,6 @@ export const metadata: Metadata = {
 
 export default function HeoGaPage() {
   return (
-    <>
-      <MenuNav />
-      <HeoGaSection />
-    </>
+    <HeoGaSection />
   );
 }

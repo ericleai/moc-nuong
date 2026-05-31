@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
 import DishCarousel from "@/components/menu/DishCarousel";
+import MenuNav from "@/components/menu/MenuNav";
 import { beefDishes } from "@/lib/menuData";
 
 export default function BeefSection() {
@@ -8,7 +9,7 @@ export default function BeefSection() {
     <section
       id="bo"
       aria-label="Bò nướng thượng hạng Mộc Nướng"
-      className="bg-primary text-white overflow-hidden scroll-mt-40"
+      className="bg-primary text-white scroll-mt-40"
     >
       {/* Immersive Beef Hero */}
       <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
@@ -46,6 +47,8 @@ export default function BeefSection() {
           </div>
         </div>
       </header>
+
+      <MenuNav />
 
       <div className="max-w-[1440px] mx-auto px-5 md:px-16 pt-12 md:pt-16 pb-[var(--spacing-section)] space-y-20 md:space-y-24">
         {/* Đại Tiệc Bò Than Hoa — Featured Banner */}

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import MenuNav from "@/components/menu/MenuNav";
 import SeafoodSection from "@/components/menu/SeafoodSection";
 
 export const metadata: Metadata = {
@@ -10,9 +9,6 @@ export const metadata: Metadata = {
 
 export default function SeafoodPage() {
   return (
-    <>
-      <MenuNav />
-      <SeafoodSection />
-    </>
+    <SeafoodSection />
   );
 }
