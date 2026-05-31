@@ -3,6 +3,7 @@ import MenuHero from "@/components/menu/MenuHero";
 import MenuNav from "@/components/menu/MenuNav";
 import ComboSection from "@/components/menu/ComboSection";
 import BeefOverview from "@/components/menu/BeefOverview";
+import HeoGaOverview from "@/components/menu/HeoGaOverview";
 import SeafoodOverview from "@/components/menu/SeafoodOverview";
 import RauLauOverview from "@/components/menu/RauLauOverview";
 
@@ -19,6 +20,7 @@ export default function MenuPage() {
       <MenuNav />
       <ComboSection />
       <BeefOverview />
+      <HeoGaOverview />
       <SeafoodOverview />
       <RauLauOverview />
     </>
