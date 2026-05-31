@@ -1,97 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
-import HotpotCarousel from "@/components/menu/HotpotCarousel";
-
-type SideDish = {
-  name: string;
-  price: string;
-  description: string;
-  image?: string;
-  icon?: string;
-};
-
-const sideDishes: SideDish[] = [
-  {
-    name: "Rau Muống Xào Tỏi",
-    price: "49k",
-    description: "Rau muống xanh giòn, xào lửa lớn với tỏi phi và vài lát ớt thơm nồng.",
-    image: images.vegStirFriedGreens,
-  },
-  {
-    name: "Rau Ngót Lào Xào Tỏi",
-    price: "75k",
-    description:
-      "Rau ngót Lào non, xào nhanh để giữ độ xanh, thêm tỏi giòn và vị ngọt mộc.",
-    image: images.vegStirFriedGreens,
-  },
-  {
-    name: "Củ Quả Luộc Kho Quẹt",
-    price: "99k",
-    description: "Đậu bắp, cà rốt, bắp cải và rau củ theo mùa chấm kho quẹt cay mặn.",
-    image: images.vegBoiledKhoQuet,
-  },
-  {
-    name: "Măng Trúc Xào Ba Chỉ",
-    price: "159k",
-    description: "Măng trúc giòn xào cùng ba chỉ cháy cạnh, hành lá, tiêu đen và ớt tươi.",
-    image: images.vegBambooPork,
-  },
-  {
-    name: "Đậu Bắp Xào Trứng Non",
-    price: "165k",
-    description: "Đậu bắp xanh xào trứng non sốt XO, vị béo nhẹ và giòn ngọt dễ ăn.",
-    image: images.vegOkra,
-  },
-  {
-    name: "Nấm & Rau Nhúng Lẩu",
-    price: "95k",
-    description: "Nấm kim châm, nấm rừng, cải thảo, rau thơm và đậu hũ cho mọi nồi lẩu.",
-    image: images.marketFresh,
-  },
-];
-
-function SideIcon({ name }: { name: string }) {
-  const common = {
-    className: "w-7 h-7",
-    fill: "none",
-    stroke: "currentColor",
-    strokeWidth: 1.8,
-    viewBox: "0 0 24 24",
-    "aria-hidden": true,
-  } as const;
-  if (name === "bowl") {
-    return (
-      <svg {...common}>
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M3 11h18M4 11a8 8 0 0016 0M9 7c0-1.5 1-2.5 1.5-3M13 7c0-1.5 1-2.5 1.5-3"
-        />
-      </svg>
-    );
-  }
-  if (name === "sprout") {
-    return (
-      <svg {...common}>
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M12 21v-7m0 0c0-2.5-2-4.5-5-4.5 0 3 2 4.5 5 4.5zm0 0c0-3 2.5-5.5 6-5.5 0 3.5-2.5 5.5-6 5.5z"
-        />
-      </svg>
-    );
-  }
-  // leaf
-  return (
-    <svg {...common}>
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M5 19c0-8 5-13 14-14 1 9-4 15-12 14m-2 0c2-5 5-8 9-10"
-      />
-    </svg>
-  );
-}
+import DishCarousel from "@/components/menu/DishCarousel";
+import { hotpotDishes, vegDishes } from "@/lib/menuData";
 
 export default function RauLauSection() {
   return (
@@ -134,76 +44,25 @@ export default function RauLauSection() {
         </header>
 
         <div className="max-w-[1440px] mx-auto px-5 md:px-16 py-[var(--spacing-section)] space-y-24 md:space-y-32">
-          {/* Tinh Hoa Rau Xanh & Nồi Lẩu — Hotpot collection (carousel) */}
-          <HotpotCarousel />
+          {/* Tinh Hoa Nồi Lẩu — slider đầy đủ */}
+          <DishCarousel
+            id="tinh-hoa-lau"
+            eyebrow="The Soul of Hotpot"
+            title="Tinh Hoa Nồi Lẩu"
+            items={hotpotDishes}
+            rows={1}
+            theme="dark"
+          />
 
-          {/* Rau, Nấm & Món Ăn Kèm — Side dishes grid */}
-          <section
-            aria-label="Rau, nấm và món ăn kèm"
-            className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12"
-          >
-            {/* Featured category */}
-            <div className="lg:col-span-5">
-              <div className="lg:sticky lg:top-40">
-                <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-4">
-                  Market Fresh
-                </span>
-                <h2 className="text-3xl md:text-[40px] font-bold mb-8 leading-tight">
-                  Rau, Nấm &amp; <br />
-                  Món Ăn Kèm
-                </h2>
-                <figure className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
-                  <Image
-                    alt="Mâm rau rừng, nấm tươi và rau củ theo mùa được tuyển chọn cho bàn lẩu tại Mộc Nướng"
-                    className="object-cover"
-                    src={images.marketFresh}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                  />
-                </figure>
-                <p className="mt-8 text-white/60 text-base md:text-lg leading-relaxed">
-                  Từng ngọn rau rừng được hái sương sớm, từng tai nấm được tuyển
-                  chọn kỹ lưỡng để đảm bảo độ tươi giòn và ngọt vị nhất cho bàn
-                  tiệc của bạn.
-                </p>
-              </div>
-            </div>
-
-            {/* Items */}
-            <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-              {sideDishes.map((item) => (
-                <article
-                  key={item.name}
-                  className="bg-white/5 p-6 rounded-3xl border border-white/5 hover:border-accent-rust/30 transition-all group"
-                >
-                  {item.image ? (
-                    <figure className="relative rounded-2xl overflow-hidden mb-6 aspect-video">
-                      <Image
-                        alt={`${item.name} — ${item.description}`}
-                        className="object-cover group-hover:scale-105 transition-transform duration-500"
-                        src={item.image}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 30vw"
-                      />
-                    </figure>
-                  ) : (
-                    <div className="w-16 h-16 bg-accent-rust/10 text-accent-rust rounded-2xl flex items-center justify-center mb-6">
-                      <SideIcon name={item.icon ?? "leaf"} />
-                    </div>
-                  )}
-                  <h3 className="text-lg md:text-xl font-bold mb-2">
-                    {item.name}
-                  </h3>
-                  <p className="text-white/50 text-sm mb-4 leading-relaxed">
-                    {item.description}
-                  </p>
-                  <strong className="text-accent-rust font-bold">
-                    {item.price}
-                  </strong>
-                </article>
-              ))}
-            </div>
-          </section>
+          {/* Rau, Nấm & Món Ăn Kèm — slider đầy đủ */}
+          <DishCarousel
+            id="rau-nam-an-kem"
+            eyebrow="Market Fresh"
+            title="Rau, Nấm & Món Ăn Kèm"
+            items={vegDishes}
+            rows={2}
+            theme="dark"
+          />
 
           {/* Nghệ Thuật Cân Bằng Vị Giác — Storytelling */}
           <section

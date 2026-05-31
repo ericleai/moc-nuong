@@ -1,43 +1,7 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
-
-const heoGaMenuItems = [
-  {
-    name: "Sườn Heo Mật Ong",
-    price: "295k",
-    image: images.porkRibsHoney,
-    description:
-      "Nướng tảng đậm đà, vị ngọt từ mật ong hoa rừng quyện cùng khói than Binchotan.",
-  },
-  {
-    name: "Ba Chỉ Cháy Cạnh",
-    price: "185k",
-    image: images.porkBellyCrispy,
-    description:
-      "Giòn rụm bên ngoài, mềm béo bên trong, tẩm ướp muối ớt cay nồng kích thích.",
-  },
-  {
-    name: "Má Heo Nướng Chao",
-    price: "195k",
-    image: images.porkCheek,
-    description:
-      "Vị chao truyền thống, thớ thịt má giòn sần sật đặc trưng không nơi nào có.",
-  },
-  {
-    name: "Gà Nướng Muối Ớt",
-    price: "350k",
-    image: images.chickenSaltChili,
-    description:
-      "Gà ta thả vườn, da giòn sém cạnh, thịt ngọt lịm thơm nồng vị ớt hiểm.",
-  },
-  {
-    name: "Gà Nướng Mắm Nhĩ",
-    price: "360k",
-    image: images.chickenFishSauce,
-    description:
-      "Đậm đà hương vị nước mắm truyền thống, lớp da óng ánh hấp dẫn.",
-  },
-];
+import DishCarousel from "@/components/menu/DishCarousel";
+import { heoGaDishes } from "@/lib/menuData";
 
 export default function HeoGaSection() {
   return (
@@ -160,78 +124,15 @@ export default function HeoGaSection() {
             </div>
           </article>
 
-          {/* Thực Đơn Heo & Gà Artisan — Grid */}
-          <section
+          {/* Thực Đơn Heo & Gà Artisan — slider đầy đủ */}
+          <DishCarousel
             id="thuc-don-heo-ga"
-            aria-label="Thực đơn heo và gà Artisan"
-            className="scroll-mt-40"
-          >
-            <div className="flex items-center justify-between mb-12 md:mb-16 gap-4">
-              <h2 className="text-3xl md:text-[40px] font-bold leading-tight">
-                Thực Đơn Heo &amp; Gà Artisan
-              </h2>
-              <div className="hidden md:flex gap-4">
-                <div className="h-px w-40 bg-white/10 self-center" />
-                <span className="text-white/40 text-xs uppercase tracking-widest">
-                  Tuyển chọn tinh hoa
-                </span>
-              </div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-              {heoGaMenuItems.map((item) => (
-                <article
-                  key={item.name}
-                  className="group bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:bg-white/10 transition-all"
-                >
-                  <figure className="relative aspect-[4/3] overflow-hidden">
-                    <Image
-                      alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                      className="object-cover group-hover:scale-110 transition-transform duration-700"
-                      src={item.image}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    />
-                  </figure>
-                  <div className="p-5 md:p-6">
-                    <div className="flex justify-between items-center mb-2 gap-3">
-                      <h3 className="text-lg md:text-xl font-bold">
-                        {item.name}
-                      </h3>
-                      <strong className="text-accent-rust font-bold shrink-0">
-                        {item.price}
-                      </strong>
-                    </div>
-                    <p className="text-white/50 text-sm leading-relaxed">
-                      {item.description}
-                    </p>
-                    <a
-                      href="#booking-menu"
-                      className="mt-5 inline-flex rounded-full bg-white px-5 py-2.5 text-xs font-bold uppercase tracking-wide text-primary transition-colors hover:bg-accent-rust hover:text-white"
-                    >
-                      Đặt món
-                    </a>
-                  </div>
-                </article>
-              ))}
-
-              {/* CTA Card */}
-              <article className="group flex flex-col justify-center items-center p-10 md:p-12 border-2 border-dashed border-white/10 rounded-3xl hover:border-accent-rust/50 transition-all">
-                <h3 className="text-lg md:text-xl font-bold mb-4 text-center">
-                  Xem Đầy Đủ Thực Đơn
-                </h3>
-                <p className="text-white/40 text-sm text-center mb-8">
-                  Khám phá Cánh Gà Than Hoa, Sườn Cay Hàn Quốc và nhiều món nướng
-                  đặc sắc khác.
-                </p>
-                <a
-                  href="#booking-menu"
-                  className="bg-white/10 px-8 py-3 rounded-full text-sm font-semibold hover:bg-white hover:text-primary transition-all"
-                >
-                  Đặt Bàn Thưởng Thức
-                </a>
-              </article>
-            </div>
-          </section>
+            eyebrow="Tuyển chọn tinh hoa"
+            title="Thực Đơn Heo & Gà Artisan"
+            items={heoGaDishes}
+            rows={2}
+            theme="dark"
+          />
         </div>
       </section>
 

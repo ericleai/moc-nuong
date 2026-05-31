@@ -1,60 +1,8 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
-import BeefCarousel from "@/components/menu/BeefCarousel";
+import DishCarousel from "@/components/menu/DishCarousel";
 import BeefSubNav from "@/components/menu/BeefSubNav";
-
-const beefGridItems = [
-  {
-    name: "Bò Cuộn Kim Châm",
-    price: "185k",
-    image: images.beefCuonKimCham,
-  },
-  {
-    name: "Ba Chỉ Bò Mỹ",
-    price: "245k",
-    image: images.beefBellyPlain,
-  },
-  {
-    name: "Lưỡi Bò Muối Tiêu",
-    price: "195k",
-    image: images.beefTongue,
-  },
-  {
-    name: "Bò Tảng Tiêu Đen",
-    price: "365k",
-    image: images.beefCubesPepper,
-  },
-  {
-    name: "Gầu Bò Sa Tế",
-    price: "225k",
-    image: images.beefBelly,
-  },
-  {
-    name: "Lõi Vai Bò Úc",
-    price: "320k",
-    image: images.beefOysterBlade,
-  },
-  {
-    name: "Bò Lá Lốt",
-    price: "165k",
-    image: images.beefLaLot,
-  },
-  {
-    name: "Diềm Thăn Bò",
-    price: "295k",
-    image: images.beefSkirtSteak,
-  },
-  {
-    name: "Thăn Ngoại Nướng Mộc",
-    price: "320k",
-    image: images.beefShoulder,
-  },
-  {
-    name: "Mông Bò Muối Tiêu",
-    price: "335k",
-    image: images.beefPicanha,
-  },
-];
+import { beefDishes } from "@/lib/menuData";
 
 export default function BeefSection() {
   return (
@@ -130,54 +78,15 @@ export default function BeefSection() {
           </div>
         </article>
 
-        {/* Thực Đơn Bò Thượng Hạng — Signature carousel */}
-        <BeefCarousel />
-
-        {/* Premium Beef Grid */}
-        <section aria-label="Bộ sưu tập bò nướng">
-          <div className="mb-10">
-            <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
-              The Collection
-            </span>
-            <h2 className="text-3xl md:text-[40px] font-bold leading-tight">
-              Premium Beef Grid
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
-            {beefGridItems.map((item) => (
-              <article
-                key={item.name}
-                className="group relative rounded-2xl overflow-hidden aspect-[4/5] md:aspect-[5/6] bg-white/5"
-              >
-                <Image
-                  alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
-                  src={item.image}
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/30 to-transparent p-4 md:p-5 flex flex-col justify-end">
-                  <div className="flex items-end justify-between gap-3">
-                    <div className="min-w-0">
-                      <h3 className="text-sm md:text-base font-bold leading-tight mb-1">
-                        {item.name}
-                      </h3>
-                      <strong className="text-accent-rust text-sm font-bold">
-                        {item.price}
-                      </strong>
-                    </div>
-                    <a
-                      href="#booking-menu"
-                      className="shrink-0 rounded-full bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-wide text-primary transition-colors hover:bg-accent-rust hover:text-white"
-                    >
-                      Đặt món
-                    </a>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+        {/* Thực Đơn Bò Thượng Hạng — slider đầy đủ */}
+        <DishCarousel
+          id="signature-beef"
+          eyebrow="Artisan Grilling"
+          title="Thực Đơn Bò Thượng Hạng"
+          items={beefDishes}
+          rows={2}
+          theme="dark"
+        />
 
         {/* Combo Bò & Bia */}
         <article className="relative group rounded-[40px] overflow-hidden shadow-2xl aspect-[16/9] md:aspect-[21/7]">
