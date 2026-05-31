@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function Promo() {
@@ -28,10 +29,12 @@ export default function Promo() {
           </div>
         </div>
         <div className="relative min-h-[350px] lg:min-h-0 overflow-hidden">
-          <img
+          <Image
             alt="Vietnamese BBQ and Beer"
-            className="absolute inset-0 w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-[3000ms] ease-out"
+            className="object-cover scale-110 group-hover:scale-100 transition-transform duration-[3000ms] ease-out"
             src={images.promoBeer}
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/30 to-transparent" />
         </div>

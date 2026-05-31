@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const beefList = [
@@ -45,10 +46,12 @@ export default function BeefOverview() {
           {/* Featured beef card */}
           <article className="col-span-12 lg:col-span-7">
             <div className="group relative rounded-3xl overflow-hidden aspect-[16/10] bg-black/20">
-              <img
+              <Image
                 alt="Sườn Bò Mỹ Than Hoa — dẻ sườn dày thịt tẩm sốt Mộc, nướng chậm trên than hoa"
-                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                className="object-cover transition-transform duration-1000 group-hover:scale-105"
                 src={images.menuOverviewBeefRibs}
+                fill
+                sizes="(max-width: 1024px) 100vw, 58vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent p-8 md:p-10 flex flex-col justify-end">
                 <div className="flex justify-between items-end gap-4">
@@ -76,11 +79,13 @@ export default function BeefOverview() {
                 key={item.name}
                 className="flex gap-5 md:gap-6 bg-white/5 p-5 rounded-3xl border border-white/10 hover:bg-white/10 transition-colors group"
               >
-                <figure className="w-28 h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden shrink-0">
-                  <img
+                <figure className="relative w-28 h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden shrink-0">
+                  <Image
                     alt={`${item.name} — ${item.description}`}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform"
+                    className="object-cover group-hover:scale-110 transition-transform"
                     src={item.image}
+                    fill
+                    sizes="128px"
                   />
                 </figure>
                 <div className="flex flex-col justify-center grow">

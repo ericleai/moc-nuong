@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const featuredBeef = [
@@ -122,11 +123,13 @@ export default function BeefCarousel() {
             key={item.name}
             className="group snap-start min-w-[280px] md:min-w-[400px] rounded-3xl overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition-all"
           >
-            <figure className="aspect-[4/3] overflow-hidden">
-              <img
+            <figure className="relative aspect-[4/3] overflow-hidden">
+              <Image
                 alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                className="object-cover group-hover:scale-110 transition-transform duration-700"
                 src={item.image}
+                fill
+                sizes="(max-width: 768px) 280px, 400px"
               />
             </figure>
             <div className="p-6 flex justify-between items-start gap-3">

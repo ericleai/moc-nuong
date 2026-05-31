@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const dishes = [
@@ -43,10 +44,12 @@ export default function SignatureDishes() {
         <article className="md:col-span-8 group relative overflow-hidden rounded-3xl border border-outline-variant/30 bg-white shadow-xl shadow-black/5 transition-all duration-700 hover:-translate-y-2">
           <div className="grid md:grid-cols-2 h-full">
             <div className="overflow-hidden h-64 md:h-full relative">
-              <img
+              <Image
                 alt={dishes[0].name}
-                className="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-[1500ms] ease-out"
+                className="object-cover scale-110 group-hover:scale-100 transition-transform duration-[1500ms] ease-out"
                 src={dishes[0].image}
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent" />
             </div>
@@ -86,10 +89,12 @@ export default function SignatureDishes() {
         {/* Small Card */}
         <article className="md:col-span-4 group relative overflow-hidden rounded-3xl border border-outline-variant/30 bg-white shadow-xl shadow-black/5 transition-all duration-700 hover:-translate-y-2">
           <div className="aspect-[4/5] overflow-hidden relative">
-            <img
+            <Image
               alt={dishes[1].name}
-              className="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-[1500ms] ease-out"
+              className="object-cover scale-110 group-hover:scale-100 transition-transform duration-[1500ms] ease-out"
               src={dishes[1].image}
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
             <div className="absolute bottom-8 left-8 right-8 text-white">

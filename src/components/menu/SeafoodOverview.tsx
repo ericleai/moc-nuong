@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const seafoodPreview = [
@@ -35,10 +36,12 @@ export default function SeafoodOverview() {
       {/* Immersive Seafood Intro */}
       <div className="relative h-[60vh] md:h-[80vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             alt="Hải sản tươi sống nướng trên bếp than Binchotan rực lửa tại Mộc Nướng"
-            className="w-full h-full object-cover"
+            className="object-cover"
             src={images.menuOverviewSeafoodHero}
+            fill
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent" />
@@ -72,11 +75,13 @@ export default function SeafoodOverview() {
         {/* Featured Seafood Platter */}
         <article className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <figure className="lg:col-span-7">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl fire-glow group">
-              <img
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl fire-glow group">
+              <Image
                 alt="Mâm Hải Sản Mộc Biệt Đãi gồm bạch tuộc nướng, mực sa tế và hàu phô mai trên mâm gỗ"
-                className="w-full aspect-[4/3] object-cover transition-transform duration-1000 group-hover:scale-105"
+                className="object-cover transition-transform duration-1000 group-hover:scale-105"
                 src={images.menuOverviewSeafoodPlatter}
+                fill
+                sizes="(max-width: 1024px) 100vw, 58vw"
               />
               <div className="absolute top-6 left-6 bg-accent-rust text-white px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
                 Đặc Sản Nhà Mộc
@@ -126,11 +131,13 @@ export default function SeafoodOverview() {
                 key={item.name}
                 className="group bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:bg-white/10 transition-all"
               >
-                <figure className="aspect-video overflow-hidden">
-                  <img
+                <figure className="relative aspect-video overflow-hidden">
+                  <Image
                     alt={`${item.name} — ${item.description}`}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="object-cover group-hover:scale-110 transition-transform duration-700"
                     src={item.image}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
                 </figure>
                 <div className="p-6">

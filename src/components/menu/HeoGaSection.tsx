@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const heoGaMenuItems = [
@@ -49,10 +50,13 @@ export default function HeoGaSection() {
         {/* Cinematic Hero */}
         <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <img
+            <Image
               alt="Tuyển tập heo và gà nướng than hoa thơm lừng trên bếp lửa hồng tại Mộc Nướng"
-              className="w-full h-full object-cover object-center"
+              className="object-cover object-center"
               src={images.heoGaHero}
+              fill
+              priority
+              sizes="100vw"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
             <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent" />
@@ -86,11 +90,13 @@ export default function HeoGaSection() {
           {/* Đại Tiệc Heo & Gà — Featured Banner */}
           <article className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <figure className="relative group rounded-3xl overflow-hidden shadow-2xl">
-                <img
+              <figure className="relative group aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+                <Image
                   alt="Đại Tiệc Heo & Gà — mâm tiệc sườn heo mật ong, ba chỉ cháy cạnh và gà nướng quây quần bên bếp than tại Mộc Nướng"
-                  className="w-full aspect-[4/3] object-cover transition-transform duration-1000 group-hover:scale-105"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-105"
                   src={images.heoGaParty}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 58vw"
                 />
                 <figcaption className="absolute top-6 left-6 bg-accent-rust text-white px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
                   Đặc Sản Nhà Mộc
@@ -141,11 +147,13 @@ export default function HeoGaSection() {
               </blockquote>
             </div>
             <div className="lg:col-span-7 order-1 lg:order-2">
-              <figure className="relative group rounded-3xl overflow-hidden shadow-2xl">
-                <img
+              <figure className="relative group aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+                <Image
                   alt="Nhóm bạn quây quần bên bàn nướng than hoa, nâng ly bia trong không gian ấm cúng tại Mộc Nướng"
-                  className="w-full aspect-[4/3] object-cover transition-transform duration-1000 group-hover:scale-105"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-105"
                   src={images.heoGaSocial}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 58vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
               </figure>
@@ -175,11 +183,13 @@ export default function HeoGaSection() {
                   key={item.name}
                   className="group bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:bg-white/10 transition-all"
                 >
-                  <figure className="aspect-[4/3] overflow-hidden">
-                    <img
+                  <figure className="relative aspect-[4/3] overflow-hidden">
+                    <Image
                       alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                      className="object-cover group-hover:scale-110 transition-transform duration-700"
                       src={item.image}
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     />
                   </figure>
                   <div className="p-5 md:p-6">
@@ -233,19 +243,23 @@ export default function HeoGaSection() {
         <div className="max-w-[1440px] mx-auto px-5 md:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-20">
             <div className="grid grid-cols-12 gap-4 items-start">
-              <figure className="col-span-7 rounded-3xl overflow-hidden shadow-2xl">
-                <img
+              <figure className="relative col-span-7 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl">
+                <Image
                   alt="Heo và gà nướng trực tiếp trên bếp than hoa tạo lớp cháy cạnh thơm khói tại Mộc Nướng"
-                  className="w-full aspect-[3/4] object-cover"
+                  className="object-cover"
                   src={images.heoGaCharcoalClose}
+                  fill
+                  sizes="(max-width: 1024px) 60vw, 30vw"
                 />
               </figure>
               <div className="col-span-5 pt-12 space-y-4">
-                <figure className="rounded-3xl overflow-hidden shadow-xl">
-                  <img
+                <figure className="relative aspect-square rounded-3xl overflow-hidden shadow-xl">
+                  <Image
                     alt="Khay sườn heo, ba chỉ, má heo và gà tẩm ướp sẵn sàng nướng than hoa tại Mộc Nướng"
-                    className="w-full aspect-square object-cover"
+                    className="object-cover"
                     src={images.heoGaMarinatedTrays}
+                    fill
+                    sizes="(max-width: 1024px) 40vw, 20vw"
                   />
                 </figure>
                 <blockquote className="bg-primary p-6 rounded-3xl text-white">

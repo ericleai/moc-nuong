@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function Reservation() {
@@ -9,10 +10,12 @@ export default function Reservation() {
       className="py-24 px-5 md:px-16 relative min-h-[70vh] flex items-center justify-center"
     >
       <div className="absolute inset-0 z-0">
-        <img
+        <Image
           alt="Mộc Nướng Atmosphere"
-          className="w-full h-full object-cover"
+          className="object-cover"
           src={images.bookingBg}
+          fill
+          sizes="100vw"
         />
         <div className="absolute inset-0 bg-primary/70 backdrop-blur-[4px]" />
       </div>

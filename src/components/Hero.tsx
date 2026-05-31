@@ -1,14 +1,18 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function Hero() {
   return (
     <section className="relative h-screen flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img
+        <Image
           alt="Mộc Nướng - Nghệ thuật nướng than hoa"
-          className="w-full h-full object-cover scale-105"
+          className="object-cover scale-105"
           src={images.hero}
+          fill
+          priority
+          sizes="100vw"
         />
         <div className="hero-gradient absolute inset-0" />
       </div>

@@ -1,40 +1,48 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const seafoodItems = [
   {
-    name: "Tôm Sú Than Hoa",
-    price: "220k",
+    name: "Ốc Hương Muối Thảo Mộc",
+    price: "269k",
     description:
-      "Tôm sú size lớn, nướng muối ớt hoặc bơ tỏi, vỏ giòn rụm thịt ngọt lịm.",
-    image: images.shrimpGrill,
+      "Ốc hương rang muối thảo mộc, sả ớt và rau răm, thơm giòn đúng vị quán nướng Việt.",
+    image: images.seafoodSnails,
+  },
+  {
+    name: "Tôm Sú Sốt Me",
+    price: "249k",
+    description:
+      "Tôm sú áp chảo sốt me chua ngọt, áo tỏi ớt và hành thơm, ăn kèm muối ớt xanh.",
+    image: images.shrimpTamarind,
+  },
+  {
+    name: "Cá Dưa Chua Tứ Xuyên",
+    price: "469k",
+    description:
+      "Cá nguyên con nấu dưa chua, cà chua, thì là và ớt, nước dùng nóng hổi chua cay.",
+    image: images.fishPickledMustard,
+  },
+  {
+    name: "Mực Hấp Sốt Thái",
+    price: "285k",
+    description:
+      "Mực tươi hấp gừng sả, rưới sốt Thái chanh ớt, giữ vị ngọt giòn tự nhiên.",
+    image: images.squidThaiSteam,
+  },
+  {
+    name: "Lẩu Cua Nghêu Hải Sản",
+    price: "599k",
+    description:
+      "Nồi lẩu cua, nghêu, tôm và rau xanh trong nước dùng chua cay kiểu Thái đậm vị biển.",
+    image: images.crabClamHotpot,
   },
   {
     name: "Bạch Tuộc Nướng Cay",
     price: "185k",
     description:
-      "Bạch tuộc đại dương, tẩm ướp sa tế đặc biệt nướng xém cạnh, giòn sần sật.",
+      "Bạch tuộc tẩm sa tế nướng xém cạnh, giòn sần sật, dành cho bàn vẫn muốn chút lửa than.",
     image: images.octopus,
-  },
-  {
-    name: "Hàu Phô Mai",
-    price: "45k/con",
-    description:
-      "Hàu sữa tươi rói, phủ lớp phô mai Mozzarella Pháp béo ngậy tan chảy.",
-    image: images.oyster,
-  },
-  {
-    name: "Mực Trứng Sa Tế",
-    price: "195k",
-    description:
-      "Mực trứng Phan Thiết đầy ắp trứng, nướng sa tế thơm lừng vị biển.",
-    image: images.squid,
-  },
-  {
-    name: "Cá Nướng Giấy Bạc",
-    price: "350k",
-    description:
-      "Cá bớp hoặc cá lăng nướng giấy bạc cùng thảo mộc rừng, thịt dai ngọt.",
-    image: images.fishFoil,
   },
 ];
 
@@ -42,16 +50,19 @@ export default function SeafoodSection() {
   return (
     <section
       id="hai-san"
-      aria-label="Hải sản nướng Mộc Nướng"
+      aria-label="Hải sản và món nóng Mộc Nướng"
       className="bg-primary text-white overflow-hidden scroll-mt-40"
     >
       {/* Immersive Seafood Hero */}
       <div className="relative h-[60vh] md:h-[80vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img
-            alt="Hải sản tươi sống nướng trên bếp than hoa tại Mộc Nướng"
-            className="w-full h-full object-cover"
+          <Image
+            alt="Hải sản tươi sống, lẩu hải sản và rau xanh trên bàn quán nướng Việt tại Mộc Nướng"
+            className="object-cover"
             src={images.seafoodHero}
+            fill
+            priority
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent" />
@@ -67,7 +78,7 @@ export default function SeafoodSection() {
             </h1>
             <p className="text-white/80 text-base md:text-lg leading-relaxed mb-10 border-l-4 border-accent-rust pl-6">
               Trải nghiệm sự giao thoa mãnh liệt giữa độ tươi rói của đại
-              dương và sức nóng rực rỡ từ than Binchotan thượng hạng.
+              dương, nồi lẩu nóng hổi và sức nóng rực rỡ từ than Binchotan thượng hạng.
             </p>
           </div>
         </div>
@@ -77,11 +88,13 @@ export default function SeafoodSection() {
         {/* Featured Seafood Platter */}
         <article className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <figure className="lg:col-span-7">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl fire-glow group">
-              <img
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl fire-glow group">
+              <Image
                 alt="Mâm hải sản Mộc Biệt Đãi gồm bạch tuộc nướng, mực sa tế, hàu phô mai trên mâm gỗ"
-                className="w-full aspect-[4/3] object-cover transition-transform duration-1000 group-hover:scale-105"
+                className="object-cover transition-transform duration-1000 group-hover:scale-105"
                 src={images.seafoodPlatter}
+                fill
+                sizes="(max-width: 1024px) 100vw, 58vw"
               />
               <div className="absolute top-6 left-6 bg-accent-rust text-white px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
                 Đặc Sản Nhà Mộc
@@ -128,7 +141,7 @@ export default function SeafoodSection() {
                 Quan sát sự biến chuyển diệu kỳ khi Sò Điệp Mỡ Hành và Tôm
                 Càng Sa Tế bắt đầu sôi sùng sục trên bếp than đỏ rực. Tiếng
                 xèo xèo cùng hương thơm biển ngất ngây tỏa ra mãnh liệt,
-                chứng cho nghệ thuật nướng Artisan đích thực.
+                chứng cho nghệ thuật xử lý hải sản tươi: nướng, hấp, xào sốt và nhúng lẩu.
               </p>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start gap-3 text-white/80">
@@ -160,11 +173,13 @@ export default function SeafoodSection() {
               </ul>
             </div>
             <figure className="lg:col-span-7">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
-                <img
-                  alt="Hải sản tươi sống đang được nướng trên bếp than hoa với lửa cháy rực"
-                  className="w-full aspect-[4/3] object-cover transition-transform duration-1000 group-hover:scale-105"
+              <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl group">
+                <Image
+                  alt="Nồi lẩu cua nghêu hải sản với rau xanh và nước dùng chua cay nóng hổi"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-105"
                   src={images.seafoodFeature}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 58vw"
                 />
               </div>
             </figure>
@@ -172,10 +187,10 @@ export default function SeafoodSection() {
         </section>
 
         {/* Seafood Grid */}
-        <section aria-label="Thực đơn hải sản nướng chi tiết">
+        <section aria-label="Thực đơn hải sản chi tiết">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
             <h2 className="text-2xl md:text-3xl font-bold">
-              Thực Đơn Hải Sản Nướng
+              Thực Đơn Hải Sản Đa Vị
             </h2>
             <span className="text-white/30 text-[10px] font-bold uppercase tracking-[0.3em]">
               Scroll to explore
@@ -187,11 +202,13 @@ export default function SeafoodSection() {
                 key={item.name}
                 className="group bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:bg-white/10 transition-all"
               >
-                <figure className="aspect-video overflow-hidden">
-                  <img
+                <figure className="relative aspect-video overflow-hidden">
+                  <Image
                     alt={`${item.name} — ${item.description}`}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="object-cover group-hover:scale-110 transition-transform duration-700"
                     src={item.image}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                 </figure>
                 <div className="p-6 md:p-8">

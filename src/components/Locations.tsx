@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const locations = [
@@ -44,10 +45,12 @@ export default function Locations() {
             key={loc.name}
             className="group relative overflow-hidden rounded-3xl h-[400px] md:h-[560px] shadow-2xl cursor-pointer"
           >
-            <img
+            <Image
               alt={`Chi nhánh ${loc.name} - ${loc.area}`}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2000ms]"
+              className="object-cover group-hover:scale-105 transition-transform duration-[2000ms]"
               src={loc.image}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/20 to-transparent opacity-90" />
             <div className="absolute bottom-0 left-0 p-8 md:p-12 w-full flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-700">

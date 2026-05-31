@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function ArtisanSection() {
@@ -13,19 +14,23 @@ export default function ArtisanSection() {
           {/* Image Grid */}
           <div className="relative">
             <div className="grid grid-cols-12 gap-4 items-start">
-              <figure className="col-span-7">
-                <img
+              <figure className="relative col-span-7 aspect-[3/4] rounded-3xl shadow-2xl overflow-hidden">
+                <Image
                   alt="Rau củ và đồ nướng trên bếp than hoa tự nhiên tại Mộc Nướng"
-                  className="rounded-3xl shadow-2xl w-full aspect-[3/4] object-cover"
+                  className="object-cover"
                   src={images.charcoalGrill}
+                  fill
+                  sizes="(max-width: 1024px) 60vw, 30vw"
                 />
               </figure>
               <div className="col-span-5 pt-12 space-y-4">
-                <figure>
-                  <img
+                <figure className="relative aspect-square rounded-3xl shadow-xl overflow-hidden">
+                  <Image
                     alt="Than hoa tự nhiên cháy âm ỉ dùng cho nướng tại Mộc"
-                    className="rounded-3xl shadow-xl w-full aspect-square object-cover"
+                    className="object-cover"
                     src={images.charcoalDetail}
+                    fill
+                    sizes="(max-width: 1024px) 40vw, 20vw"
                   />
                 </figure>
                 <div className="bg-primary p-5 rounded-3xl text-white">

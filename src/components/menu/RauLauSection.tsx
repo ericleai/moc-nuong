@@ -1,43 +1,52 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 import HotpotCarousel from "@/components/menu/HotpotCarousel";
 
-const sideDishes = [
+type SideDish = {
+  name: string;
+  price: string;
+  description: string;
+  image?: string;
+  icon?: string;
+};
+
+const sideDishes: SideDish[] = [
   {
-    name: "Rau Rừng Kho Quẹt",
-    price: "125k",
-    description: "Đặc sản vùng cao, chấm cùng sốt kho quẹt đậm đà, cháy cạnh.",
-    image: images.vegMixedGrill,
+    name: "Rau Muống Xào Tỏi",
+    price: "49k",
+    description: "Rau muống xanh giòn, xào lửa lớn với tỏi phi và vài lát ớt thơm nồng.",
+    image: images.vegStirFriedGreens,
   },
   {
-    name: "Nấm Nướng Giấy Bạc",
-    price: "95k",
-    description:
-      "Hỗn hợp nấm rừng nướng chậm giữ trọn tinh túy và mùi khói nhẹ.",
-    icon: "leaf",
-  },
-  {
-    name: "Cải Xanh Mỡ Hành",
-    price: "65k",
-    description: "Cải xanh non mướt, xào nhanh với mỡ hành thơm ngậy.",
-    icon: "sprout",
-  },
-  {
-    name: "Đậu Hũ Lá Chuối",
+    name: "Rau Ngót Lào Xào Tỏi",
     price: "75k",
-    description: "Đậu hũ non bọc lá chuối nướng, thơm mùi thảo mộc dân dã.",
-    icon: "leaf",
+    description:
+      "Rau ngót Lào non, xào nhanh để giữ độ xanh, thêm tỏi giòn và vị ngọt mộc.",
+    image: images.vegStirFriedGreens,
   },
   {
-    name: "Tàu Hũ Ky",
-    price: "45k",
-    description: "Váng đậu chiên giòn tan, nhúng lẩu thấm đẫm nước dùng.",
-    icon: "sprout",
+    name: "Củ Quả Luộc Kho Quẹt",
+    price: "99k",
+    description: "Đậu bắp, cà rốt, bắp cải và rau củ theo mùa chấm kho quẹt cay mặn.",
+    image: images.vegBoiledKhoQuet,
   },
   {
-    name: "Mì Udon",
-    price: "35k",
-    description: "Sợi mì tươi dai ngon, kết thúc hoàn hảo cho bữa tiệc lẩu.",
-    icon: "bowl",
+    name: "Măng Trúc Xào Ba Chỉ",
+    price: "159k",
+    description: "Măng trúc giòn xào cùng ba chỉ cháy cạnh, hành lá, tiêu đen và ớt tươi.",
+    image: images.vegBambooPork,
+  },
+  {
+    name: "Đậu Bắp Xào Trứng Non",
+    price: "165k",
+    description: "Đậu bắp xanh xào trứng non sốt XO, vị béo nhẹ và giòn ngọt dễ ăn.",
+    image: images.vegOkra,
+  },
+  {
+    name: "Nấm & Rau Nhúng Lẩu",
+    price: "95k",
+    description: "Nấm kim châm, nấm rừng, cải thảo, rau thơm và đậu hũ cho mọi nồi lẩu.",
+    image: images.marketFresh,
   },
 ];
 
@@ -95,10 +104,13 @@ export default function RauLauSection() {
         {/* Cinematic Hero */}
         <header className="relative h-[70vh] md:h-[80vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <img
+            <Image
               alt="Nồi lẩu xương than hoa nóng hổi cùng mâm rau rừng tươi xanh bốc khói tại Mộc Nướng"
-              className="w-full h-full object-cover object-center"
+              className="object-cover object-center"
               src={images.rauLauHero}
+              fill
+              priority
+              sizes="100vw"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
             <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent" />
@@ -140,11 +152,13 @@ export default function RauLauSection() {
                   Rau, Nấm &amp; <br />
                   Món Ăn Kèm
                 </h2>
-                <figure className="rounded-3xl overflow-hidden shadow-2xl border border-white/10">
-                  <img
+                <figure className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+                  <Image
                     alt="Mâm rau rừng, nấm tươi và rau củ theo mùa được tuyển chọn cho bàn lẩu tại Mộc Nướng"
-                    className="w-full aspect-[4/5] object-cover"
+                    className="object-cover"
                     src={images.marketFresh}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 42vw"
                   />
                 </figure>
                 <p className="mt-8 text-white/60 text-base md:text-lg leading-relaxed">
@@ -163,11 +177,13 @@ export default function RauLauSection() {
                   className="bg-white/5 p-6 rounded-3xl border border-white/5 hover:border-accent-rust/30 transition-all group"
                 >
                   {item.image ? (
-                    <figure className="rounded-2xl overflow-hidden mb-6 aspect-video">
-                      <img
+                    <figure className="relative rounded-2xl overflow-hidden mb-6 aspect-video">
+                      <Image
                         alt={`${item.name} — ${item.description}`}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
                         src={item.image}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 30vw"
                       />
                     </figure>
                   ) : (
@@ -228,11 +244,13 @@ export default function RauLauSection() {
                 aria-hidden="true"
                 className="absolute -inset-4 bg-accent-rust/10 blur-3xl rounded-full"
               />
-              <figure className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10">
-                <img
+              <figure className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+                <Image
                   alt="Mâm rau nấm tươi mát cân bằng cùng nồi lẩu nóng trong bữa tiệc tại Mộc Nướng"
-                  className="w-full aspect-square object-cover"
-                  src={images.hotpotMushroom}
+                  className="object-cover"
+                  src={images.hotpotFishCake}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </figure>
             </div>
@@ -248,19 +266,23 @@ export default function RauLauSection() {
         <div className="max-w-[1440px] mx-auto px-5 md:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-20">
             <div className="grid grid-cols-12 gap-4 items-start">
-              <figure className="col-span-7 rounded-3xl overflow-hidden shadow-2xl">
-                <img
+              <figure className="relative col-span-7 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl">
+                <Image
                   alt="Than hoa tự nhiên cháy âm ỉ tạo nên hương vị đặc trưng cho nồi lẩu tại Mộc Nướng"
-                  className="w-full aspect-[3/4] object-cover"
+                  className="object-cover"
                   src={images.charcoalGrill}
+                  fill
+                  sizes="(max-width: 1024px) 60vw, 30vw"
                 />
               </figure>
               <div className="col-span-5 pt-12 space-y-4">
-                <figure className="rounded-3xl overflow-hidden shadow-xl">
-                  <img
+                <figure className="relative aspect-square rounded-3xl overflow-hidden shadow-xl">
+                  <Image
                     alt="Cận cảnh ngọn lửa than hồng rực đỏ trên bếp ninh nước lẩu của Mộc Nướng"
-                    className="w-full aspect-square object-cover"
+                    className="object-cover"
                     src={images.charcoalDetail}
+                    fill
+                    sizes="(max-width: 1024px) 40vw, 20vw"
                   />
                 </figure>
                 <blockquote className="bg-primary p-6 rounded-3xl text-white">

@@ -1,32 +1,45 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const hotpots = [
   {
-    name: "Lẩu Bò Mộc",
-    price: "550k",
-    description: "Thịt bò tơ mềm mại, nước dùng thảo mộc thanh ngọt.",
+    name: "Lẩu Bò Tươi Tự Do",
+    price: "589k",
+    description: "Bắp bò, bò viên, nấm và rau xanh nhúng nước dùng xương thảo mộc.",
     image: images.hotpotBeef,
   },
   {
+    name: "Lẩu Gà Đen Nấm Rừng",
+    price: "499k",
+    description: "Gà đen, nấm rừng và vị thuốc Bắc nhẹ, nước dùng ngọt thanh.",
+    image: images.hotpotChicken,
+  },
+  {
     name: "Lẩu Thái Hải Sản",
-    price: "680k",
-    description: "Vị chua cay đặc trưng, hải sản tươi rói đánh bắt trong ngày.",
+    price: "599k",
+    description: "Vị chua cay đặc trưng, tôm mực cua nghêu tươi và rau ăn lẩu.",
     image: images.hotpotThai,
   },
   {
-    name: "Lẩu Nấm Thanh Ngọt",
-    price: "490k",
-    description: "Hương vị thiên nhiên từ 12 loại nấm quý, nhẹ bụng mà đậm đà.",
-    image: images.hotpotMushroom,
+    name: "Lẩu Riêu Cua Bắp Bò",
+    price: "589k",
+    description: "Riêu cua đồng béo thơm, bắp bò, đậu hũ, cà chua và rau sống.",
+    image: images.hotpotCrab,
   },
   {
-    name: "Lẩu Xương Than Hoa",
-    price: "520k",
-    description: "Ninh xương liên tục 24h trên than hồng cho vị ngọt sâu.",
-    image: images.rauLauHero,
+    name: "Lẩu Ếch Măng Cay",
+    price: "489k",
+    description: "Ếch chắc thịt nấu măng cay, lá lốt, rau muống và nấm tươi.",
+    image: images.hotpotFrog,
+  },
+  {
+    name: "Lẩu Cá Thác Lác",
+    price: "459k",
+    description: "Chả cá thác lác dai ngọt, khổ qua, thì là và nước dùng trong.",
+    image: images.hotpotFishCake,
   },
 ];
 
@@ -111,10 +124,12 @@ export default function HotpotCarousel() {
             className="group snap-start min-w-[300px] md:min-w-[420px]"
           >
             <div className="relative rounded-3xl overflow-hidden aspect-[4/5] shadow-2xl">
-              <img
+              <Image
                 alt={`${item.name} — ${item.description}`}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
                 src={item.image}
+                fill
+                sizes="(max-width: 768px) 300px, 420px"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent flex flex-col justify-end p-8">
                 <div className="flex justify-between items-end gap-3">

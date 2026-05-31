@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 const hotpotPreview = [
@@ -61,11 +62,13 @@ export default function RauLauOverview() {
             key={item.name}
             className="group bg-surface border border-primary/5 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all"
           >
-            <figure className="aspect-[4/3] overflow-hidden">
-              <img
+            <figure className="relative aspect-[4/3] overflow-hidden">
+              <Image
                 alt={`${item.name} — ${item.description}`}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                className="object-cover group-hover:scale-110 transition-transform duration-700"
                 src={item.image}
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
               />
             </figure>
             <div className="p-6 md:p-8">
@@ -87,11 +90,13 @@ export default function RauLauOverview() {
       <div className="grid grid-cols-2 md:grid-cols-4 gap-5 mt-8">
         {vegPreview.map((item) => (
           <article key={item.name} className="group">
-            <figure className="aspect-[4/3] rounded-2xl overflow-hidden mb-3">
-              <img
+            <figure className="relative aspect-[4/3] rounded-2xl overflow-hidden mb-3">
+              <Image
                 alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                className="object-cover group-hover:scale-110 transition-transform duration-700"
                 src={item.image}
+                fill
+                sizes="(max-width: 768px) 50vw, 25vw"
               />
             </figure>
             <div className="flex justify-between items-center gap-2">

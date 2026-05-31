@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 import BeefCarousel from "@/components/menu/BeefCarousel";
 import BeefSubNav from "@/components/menu/BeefSubNav";
@@ -65,10 +66,13 @@ export default function BeefSection() {
       {/* Immersive Beef Hero */}
       <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             alt="Bò nướng than hoa với ngọn lửa rực rỡ trên bếp nướng tại Mộc Nướng"
-            className="w-full h-full object-cover object-center"
+            className="object-cover object-center"
             src={images.beefHero}
+            fill
+            priority
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent" />
@@ -102,10 +106,12 @@ export default function BeefSection() {
       <div className="max-w-[1440px] mx-auto px-5 md:px-16 pt-12 md:pt-16 pb-[var(--spacing-section)] space-y-20 md:space-y-24">
         {/* Đại Tiệc Bò Than Hoa — Featured Banner */}
         <article className="relative group rounded-[40px] overflow-hidden shadow-2xl aspect-[3/2] md:aspect-[25/9]">
-          <img
+          <Image
             alt="Đại Tiệc Bò Than Hoa — bàn tiệc bò nướng thượng hạng quây quần bên bếp than hoa tại Mộc Nướng"
-            className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+            className="object-cover transition-transform duration-1000 group-hover:scale-105"
             src={images.beefParty}
+            fill
+            sizes="(max-width: 1440px) 100vw, 1440px"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/40 to-transparent flex items-center p-8 md:p-20">
             <div className="max-w-md">
@@ -143,10 +149,12 @@ export default function BeefSection() {
                 key={item.name}
                 className="group relative rounded-2xl overflow-hidden aspect-[4/5] md:aspect-[5/6] bg-white/5"
               >
-                <img
+                <Image
                   alt={`${item.name} nướng than hoa tại Mộc Nướng`}
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                   src={item.image}
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 25vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/30 to-transparent p-4 md:p-5 flex flex-col justify-end">
                   <div className="flex items-end justify-between gap-3">
@@ -173,10 +181,12 @@ export default function BeefSection() {
 
         {/* Combo Bò & Bia */}
         <article className="relative group rounded-[40px] overflow-hidden shadow-2xl aspect-[16/9] md:aspect-[21/7]">
-          <img
+          <Image
             alt="Combo Bò và Bia — thịt bò nướng thượng hạng kết hợp bia craft mát lạnh tại Mộc Nướng"
-            className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+            className="object-cover transition-transform duration-1000 group-hover:scale-105"
             src={images.comboBeerBBQ}
+            fill
+            sizes="(max-width: 1440px) 100vw, 1440px"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-8 md:p-16">
             <div className="flex flex-col md:flex-row justify-between md:items-end gap-4">
@@ -206,18 +216,22 @@ export default function BeefSection() {
           className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-16 scroll-mt-48"
         >
           <div className="grid grid-cols-2 gap-4">
-            <figure className="rounded-3xl overflow-hidden shadow-2xl">
-              <img
+            <figure className="relative aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl">
+              <Image
                 alt="Mông bò muối tiêu nướng than hoa với lớp mỡ viền thơm béo tại Mộc Nướng"
-                className="w-full aspect-[3/4] object-cover"
+                className="object-cover"
                 src={images.beefPicanha}
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
               />
             </figure>
-            <figure className="rounded-3xl overflow-hidden shadow-2xl mt-10">
-              <img
+            <figure className="relative aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl mt-10">
+              <Image
                 alt="Bò tảng tiêu đen nướng cháy cạnh trên bếp than hoa tại Mộc Nướng"
-                className="w-full aspect-[3/4] object-cover"
+                className="object-cover"
                 src={images.beefCubesPepper}
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
               />
             </figure>
           </div>

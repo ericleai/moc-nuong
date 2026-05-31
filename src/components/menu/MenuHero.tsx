@@ -1,13 +1,17 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function MenuHero() {
   return (
     <header className="relative h-[90vh] w-full flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img
+        <Image
           alt="Thịt nướng than hoa cận cảnh với lớp cháy cạnh hoàn hảo tại Mộc Nướng"
-          className="w-full h-full object-cover scale-105"
+          className="object-cover scale-105"
           src={images.menuOverviewHero}
+          fill
+          priority
+          sizes="100vw"
         />
         <div className="hero-gradient absolute inset-0" />
       </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 export default function SocialDining() {
@@ -9,11 +10,13 @@ export default function SocialDining() {
       <div className="max-w-[1440px] mx-auto px-5 md:px-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
           <div className="relative group">
-            <div className="rounded-3xl overflow-hidden shadow-2xl transition-transform duration-1000 group-hover:scale-[1.02]">
-              <img
+            <div className="relative h-[400px] md:h-[600px] lg:h-[720px] rounded-3xl overflow-hidden shadow-2xl transition-transform duration-1000 group-hover:scale-[1.02]">
+              <Image
                 alt="Văn hóa nhậu tại Mộc Nướng"
-                className="w-full h-[400px] md:h-[600px] lg:h-[720px] object-cover"
+                className="object-cover"
                 src={images.socialDining}
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
             <div className="absolute -bottom-8 -right-4 md:-right-10 w-48 h-48 md:w-56 md:h-56 bg-accent-rust text-white rounded-3xl shadow-2xl flex flex-col items-center justify-center p-6 text-center border-8 border-surface-container z-20 group-hover:rotate-3 transition-transform duration-500">

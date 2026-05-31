@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { images } from "@/lib/images";
 
 type Combo = {
@@ -149,11 +150,12 @@ export default function ComboSection() {
             className="group snap-start shrink-0 w-[280px] md:w-[calc((100%-72px)/4)] flex flex-col rounded-3xl overflow-hidden border border-primary bg-primary shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-500"
           >
             <figure className="relative aspect-[4/3] overflow-hidden">
-              <img
+              <Image
                 alt={`${combo.name} — mâm nướng combo tại Mộc Nướng`}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
                 src={combo.image}
-                loading="lazy"
+                fill
+                sizes="(max-width: 768px) 280px, 25vw"
               />
               {combo.tag && (
                 <span className="absolute top-4 left-4 px-3 py-1 bg-accent-rust text-white text-[10px] font-bold uppercase tracking-widest rounded-full shadow-lg">
