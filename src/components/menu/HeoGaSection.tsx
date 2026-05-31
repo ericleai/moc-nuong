@@ -13,7 +13,7 @@ export default function HeoGaSection() {
         className="bg-primary text-white scroll-mt-40"
       >
         {/* Cinematic Hero */}
-        <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
+        <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               alt="Tuyển tập heo và gà nướng than hoa thơm lừng trên bếp lửa hồng tại Mộc Nướng"

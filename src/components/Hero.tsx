@@ -4,7 +4,7 @@ import { images } from "@/lib/images";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen flex items-center overflow-hidden">
+    <section className="relative h-[78vh] md:h-[80vh] flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           alt="Mộc Nướng - Nghệ thuật nướng than hoa"

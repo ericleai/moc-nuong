@@ -3,7 +3,7 @@ import { images } from "@/lib/images";
 
 export default function MenuHero() {
   return (
-    <header className="relative h-[90vh] w-full flex items-center overflow-hidden">
+    <header className="relative h-[68vh] md:h-[74vh] w-full flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           alt="Thịt nướng than hoa cận cảnh với lớp cháy cạnh hoàn hảo tại Mộc Nướng"

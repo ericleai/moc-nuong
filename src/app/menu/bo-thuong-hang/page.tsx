@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BeefSection from "@/components/menu/BeefSection";
 
 export const metadata: Metadata = {
-  title: "Bò Thượng Hạng | Mộc Nướng - Nghệ Thuật Nướng Than Hoa",
+  title: "Bò Nướng Than Hoa Thượng Hạng",
   description:
     "Bò Wagyu vân mỡ cẩm thạch, sườn bò Mỹ, dẻ sườn Úc nướng than hoa tại Mộc Nướng. Đại tiệc bò than hoa và combo bò & bia cho nhóm bạn.",
 };

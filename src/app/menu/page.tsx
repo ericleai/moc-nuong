@@ -8,7 +8,7 @@ import SeafoodOverview from "@/components/menu/SeafoodOverview";
 import RauLauOverview from "@/components/menu/RauLauOverview";
 
 export const metadata: Metadata = {
-  title: "Thực Đơn | Mộc Nướng - Nghệ Thuật Nướng Than Hoa",
+  title: "Thực Đơn Nướng Than Hoa",
   description:
     "Khám phá thực đơn nướng than hoa tinh túy tại Mộc Nướng: combo trứ danh, bò Wagyu thượng hạng, hải sản tươi sống và nhiều hơn nữa.",
 };

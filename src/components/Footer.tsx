@@ -164,7 +164,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-[0.2em] font-semibold opacity-40 text-white">
-          <p>© 2026 Mộc Nướng Artisan Hearth. All Rights Reserved.</p>
+          <p>© <time dateTime="2026">2026</time> Mộc Nướng Artisan Hearth. All Rights Reserved.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-accent-rust transition-colors">
               Chính sách bảo mật

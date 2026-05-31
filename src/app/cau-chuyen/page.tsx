@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Câu Chuyện | Mộc Nướng - Nghệ Thuật Nướng Than Hoa",
+  title: "Câu Chuyện Thương Hiệu",
   description:
     "Hành trình của Mộc Nướng: từ ngọn lửa than hồng bên hè phố Sài Gòn đến nghệ thuật nướng Artisan. Triết lý nguyên bản, nguyên liệu tươi và văn hóa sum vầy.",
 };
@@ -71,7 +71,7 @@ export default function StoryPage() {
       <Header />
       <main className="pt-20">
         {/* Hero */}
-        <section className="relative h-[70vh] md:h-[80vh] w-full flex items-center overflow-hidden">
+        <section className="relative h-[58vh] md:h-[66vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.socialDining}
@@ -191,9 +191,18 @@ export default function StoryPage() {
                 key={m.year}
                 className="relative bg-surface-container rounded-3xl p-8 border border-primary/5"
               >
-                <span className="text-accent-rust text-4xl md:text-5xl font-bold block mb-4">
-                  {m.year}
-                </span>
+                {/^\d{4}$/.test(m.year) ? (
+                  <time
+                    dateTime={m.year}
+                    className="text-accent-rust text-4xl md:text-5xl font-bold block mb-4"
+                  >
+                    {m.year}
+                  </time>
+                ) : (
+                  <span className="text-accent-rust text-4xl md:text-5xl font-bold block mb-4">
+                    {m.year}
+                  </span>
+                )}
                 <h3 className="text-lg font-bold text-primary mb-3">{m.title}</h3>
                 <p className="text-secondary text-sm leading-relaxed">{m.desc}</p>
               </article>

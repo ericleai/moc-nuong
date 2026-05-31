@@ -3,10 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
 import { images } from "@/lib/images";
+import { SITE_URL, restaurant } from "@/lib/restaurant";
 
 export const metadata: Metadata = {
-  title: "Chi Nhánh | Mộc Nướng - Nghệ Thuật Nướng Than Hoa",
+  title: "Hệ Thống Chi Nhánh",
   description:
     "Hệ thống chi nhánh Mộc Nướng tại Sài Gòn và Hà Nội. Địa chỉ, giờ mở cửa, hotline đặt bàn và chỉ đường tới không gian nướng than hoa gần bạn nhất.",
 };
@@ -44,13 +46,38 @@ const branches: Branch[] = [
   },
 ];
 
+const branchesSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: branches.map((b, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: {
+      "@type": "Restaurant",
+      name: `${restaurant.name} — ${b.name}`,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: b.address,
+        addressLocality: b.area,
+        addressCountry: "VN",
+      },
+      telephone: b.phone,
+      openingHours: "Mo-Su 10:00-23:00",
+      servesCuisine: [...restaurant.servesCuisine],
+      priceRange: restaurant.priceRange,
+      url: `${SITE_URL}/chi-nhanh`,
+    },
+  })),
+};
+
 export default function BranchesPage() {
   return (
     <>
+      <JsonLd data={branchesSchema} />
       <Header />
       <main className="pt-20">
         {/* Hero */}
-        <section className="relative h-[60vh] md:h-[70vh] w-full flex items-center overflow-hidden">
+        <section className="relative h-[54vh] md:h-[62vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.locationSaigon}

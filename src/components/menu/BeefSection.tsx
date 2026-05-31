@@ -12,7 +12,7 @@ export default function BeefSection() {
       className="bg-primary text-white scroll-mt-40"
     >
       {/* Immersive Beef Hero */}
-      <header className="relative h-[70vh] md:h-[85vh] w-full flex items-center overflow-hidden">
+      <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             alt="Bò nướng than hoa với ngọn lửa rực rỡ trên bếp nướng tại Mộc Nướng"
@@ -30,8 +30,8 @@ export default function BeefSection() {
             <span className="inline-block py-1.5 px-4 mb-6 border border-accent-rust/30 bg-accent-rust/10 backdrop-blur-sm rounded-full text-accent-rust text-[10px] font-bold uppercase tracking-[0.25em]">
               Artisan Beef Experience
             </span>
-            <h1 className="text-[52px] md:text-[64px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
-              Premium Beef Selection
+            <h1 className="text-[40px] md:text-[56px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
+              Bò Nướng Than Hoa Thượng Hạng
             </h1>
             <p className="text-white/85 text-base md:text-lg leading-relaxed mb-10 max-w-xl">
               Nơi ngọn lửa than hồng đánh thức hương vị nguyên bản từ những

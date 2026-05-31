@@ -13,7 +13,7 @@ export default function RauLauSection() {
         className="bg-primary text-white scroll-mt-40"
       >
         {/* Cinematic Hero */}
-        <header className="relative h-[70vh] md:h-[80vh] w-full flex items-center overflow-hidden">
+        <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               alt="Nồi lẩu xương than hoa nóng hổi cùng mâm rau rừng tươi xanh bốc khói tại Mộc Nướng"
@@ -31,9 +31,9 @@ export default function RauLauSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 Thanh Tao &amp; Cân Bằng
               </span>
-              <h1 className="text-[44px] md:text-[64px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
-                Sự Giao Thoa <br />
-                Vị Ngọt &amp; Tươi Mát
+              <h1 className="text-[36px] md:text-[56px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
+                Rau Rừng &amp; Lẩu Nóng <br />
+                Than Hoa
               </h1>
               <p className="text-white/85 text-base md:text-lg leading-relaxed max-w-lg border-l-4 border-accent-rust pl-6">
                 Sự kết hợp tinh tế giữa vị ngọt thanh của nước dùng ninh từ than

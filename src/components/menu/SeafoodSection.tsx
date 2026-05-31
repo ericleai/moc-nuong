@@ -12,7 +12,7 @@ export default function SeafoodSection() {
       className="bg-primary text-white scroll-mt-40"
     >
       {/* Immersive Seafood Hero */}
-      <div className="relative h-[60vh] md:h-[80vh] w-full flex items-center overflow-hidden">
+      <div className="relative h-[55vh] md:h-[68vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             alt="Hải sản tươi sống, lẩu hải sản và rau xanh trên bàn quán nướng Việt tại Mộc Nướng"
@@ -30,9 +30,9 @@ export default function SeafoodSection() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               Deep Sea Essence
             </span>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-8 tracking-tight">
-              Tinh Hoa <br />
-              Biển Khơi & Lửa
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8 tracking-tight">
+              Hải Sản Nướng <br />
+              Than Hoa Tươi Sống
             </h1>
             <p className="text-white/80 text-base md:text-lg leading-relaxed mb-10 border-l-4 border-accent-rust pl-6">
               Trải nghiệm sự giao thoa mãnh liệt giữa độ tươi rói của đại
