@@ -1,30 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { images } from "@/lib/images";
-
-const seafoodPreview = [
-  {
-    name: "Tôm Sú Than Hoa",
-    price: "220k",
-    description:
-      "Tôm sú size lớn, nướng muối ớt hoặc bơ tỏi, vỏ giòn rụm thịt ngọt lịm.",
-    image: images.menuOverviewShrimpGrill,
-  },
-  {
-    name: "Bạch Tuộc Nướng Cay",
-    price: "185k",
-    description:
-      "Bạch tuộc đại dương, tẩm ướp sa tế đặc biệt nướng xém cạnh, giòn sần sật.",
-    image: images.menuOverviewOctopus,
-  },
-  {
-    name: "Hàu Phô Mai",
-    price: "45k/con",
-    description:
-      "Hàu sữa tươi rói, phủ lớp phô mai Mozzarella Pháp béo ngậy tan chảy.",
-    image: images.menuOverviewOyster,
-  },
-];
+import DishCarousel from "@/components/menu/DishCarousel";
+import { seafoodDishes } from "@/lib/menuData";
 
 export default function SeafoodOverview() {
   return (
@@ -115,68 +93,37 @@ export default function SeafoodOverview() {
           </div>
         </article>
 
-        {/* Curated grid preview */}
-        <section aria-label="Món hải sản nướng tiêu biểu">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
-            <h3 className="text-2xl md:text-3xl font-bold">
-              Thực Đơn Hải Sản Nướng
-            </h3>
-            <span className="text-white/30 text-[10px] font-bold uppercase tracking-[0.3em]">
-              Tuyển chọn tiêu biểu
-            </span>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {seafoodPreview.map((item) => (
-              <article
-                key={item.name}
-                className="group bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:bg-white/10 transition-all"
-              >
-                <figure className="relative aspect-video overflow-hidden">
-                  <Image
-                    alt={`${item.name} — ${item.description}`}
-                    className="object-cover group-hover:scale-110 transition-transform duration-700"
-                    src={item.image}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  />
-                </figure>
-                <div className="p-6">
-                  <div className="flex justify-between items-center mb-2 gap-2">
-                    <h4 className="text-lg font-bold">{item.name}</h4>
-                    <strong className="text-accent-rust font-bold shrink-0">
-                      {item.price}
-                    </strong>
-                  </div>
-                  <p className="text-white/50 text-sm line-clamp-2">
-                    {item.description}
-                  </p>
-                </div>
-              </article>
-            ))}
+        {/* Curated slider preview */}
+        <DishCarousel
+          eyebrow="Tuyển chọn tiêu biểu"
+          title="Thực Đơn Hải Sản Nướng"
+          items={seafoodDishes.slice(0, 8)}
+          rows={1}
+          theme="dark"
+        />
 
-            {/* CTA Card → detail subpage */}
-            <Link
-              href="/menu/hai-san"
-              className="group flex flex-col justify-center items-center p-10 border-2 border-dashed border-white/10 rounded-3xl hover:border-accent-rust/50 transition-all text-center"
+        <div className="flex justify-center">
+          <Link
+            href="/menu/hai-san"
+            className="inline-flex items-center gap-2 border border-white/30 text-white px-10 py-4 rounded-full text-sm font-semibold tracking-wide hover:bg-white hover:text-primary transition-all"
+          >
+            Xem Tất Cả Hải Sản
+            <svg
+              className="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
             >
-              <svg
-                className="w-12 h-12 text-accent-rust mb-6"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z" />
-              </svg>
-              <h4 className="text-lg font-bold mb-3">Xem Toàn Bộ Thực Đơn</h4>
-              <p className="text-white/40 text-sm mb-6">
-                Khám phá hàng chục món hải sản và đồ nướng khác từ Mộc.
-              </p>
-              <span className="bg-white/10 px-8 py-3 rounded-full text-sm font-semibold group-hover:bg-white group-hover:text-primary transition-all">
-                Xem Menu Đầy Đủ
-              </span>
-            </Link>
-          </div>
-        </section>
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+              />
+            </svg>
+          </Link>
+        </div>
       </div>
     </section>
   );
