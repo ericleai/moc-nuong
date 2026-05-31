@@ -37,32 +37,32 @@ const pillars = [
 
 const milestones = [
   {
-    year: "2016",
+    year: "2025",
+    title: "Ấp Ủ Ý Tưởng",
+    desc: "Mộc Nướng nhen nhóm từ tình yêu với những buổi tối quây quần bên bếp than hồng và ước mơ về một không gian nướng Artisan đúng chất Việt.",
+  },
+  {
+    year: "2026",
     title: "Ngọn Lửa Đầu Tiên",
-    desc: "Mộc Nướng khởi nguồn từ một quán nhỏ ven đường Sài Gòn, nơi bếp than hồng đỏ lửa mỗi đêm.",
+    desc: "Khai trương Saigon Garden — không gian đầu tiên giữa lòng Quận 1, nơi bếp than hồng chính thức đỏ lửa đón những vị khách thân thương.",
   },
   {
-    year: "2019",
+    year: "2026",
     title: "Định Hình Artisan",
-    desc: "Hoàn thiện công thức tẩm ướp và quy trình nướng than hoa chuẩn mực, tạo nên dấu ấn hương vị riêng.",
+    desc: "Hoàn thiện công thức tẩm ướp và quy trình nướng than hoa chuẩn mực, tạo nên dấu ấn hương vị riêng của nhà Mộc.",
   },
   {
-    year: "2022",
-    title: "Vươn Ra Hà Nội",
-    desc: "Khai trương không gian Hanoi Hearth giữa lòng phố cổ, mang tinh thần Mộc đến với thực khách miền Bắc.",
-  },
-  {
-    year: "2024",
-    title: "Cộng Đồng Nhà Mộc",
-    desc: "Hàng trăm nghìn lượt khách đã ghé Mộc, biến mỗi chi nhánh thành điểm hẹn của những cuộc vui sum vầy.",
+    year: "Tương lai",
+    title: "Hành Trình Phía Trước",
+    desc: "Từng bước mang tinh thần Mộc đến nhiều thực khách hơn, biến mỗi không gian thành điểm hẹn của những cuộc vui sum vầy.",
   },
 ];
 
 const values = [
   { stat: "100%", label: "Than hoa tự nhiên" },
-  { stat: "8+", label: "Năm bên bếp lửa" },
-  { stat: "2", label: "Không gian Artisan" },
+  { stat: "2026", label: "Năm thành lập" },
   { stat: "50+", label: "Món nướng & lẩu" },
+  { stat: "1", label: "Niềm tin vào lửa" },
 ];
 
 export default function StoryPage() {
@@ -116,7 +116,7 @@ export default function StoryPage() {
                 />
               </div>
               <div className="absolute -bottom-8 -left-4 md:-left-10 w-44 h-44 bg-primary text-white rounded-3xl shadow-2xl flex flex-col items-center justify-center p-6 text-center border-8 border-surface z-20">
-                <span className="text-4xl font-bold leading-none mb-2">2016</span>
+                <span className="text-4xl font-bold leading-none mb-2">2026</span>
                 <span className="text-[10px] uppercase tracking-[0.25em] font-bold opacity-80">
                   Năm khởi nguồn
                 </span>
