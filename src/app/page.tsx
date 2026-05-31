@@ -11,7 +11,9 @@ import Reservation from "@/components/Reservation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Nhà Hàng Nướng Than Hoa Artisan",
+  title: {
+    absolute: "Mộc Nướng | Nhà Hàng Nướng Than Hoa Artisan Sài Gòn & Hà Nội",
+  },
   description:
     "Mộc Nướng — nhà hàng nướng than hoa với bò Wagyu, hải sản tươi, heo gà và lẩu nóng. Không gian sum vầy, bia mát tại Sài Gòn & Hà Nội. Đặt bàn ngay!",
   alternates: { canonical: "/" },
