@@ -65,7 +65,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/#story"
+                  href="/cau-chuyen"
                   className="hover:text-accent-rust transition-colors"
                 >
                   Câu Chuyện
@@ -73,10 +73,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/#locations"
+                  href="/chi-nhanh"
                   className="hover:text-accent-rust transition-colors"
                 >
-                  Vị Trí
+                  Chi Nhánh
                 </Link>
               </li>
               <li>

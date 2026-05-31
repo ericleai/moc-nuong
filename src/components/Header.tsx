@@ -37,13 +37,13 @@ export default function Header() {
             Thực Đơn
           </Link>
           <Link
-            href="/#story"
+            href="/cau-chuyen"
             className="text-secondary text-sm tracking-wide hover:text-primary transition-colors"
           >
             Câu Chuyện
           </Link>
           <Link
-            href="/#locations"
+            href="/chi-nhanh"
             className="text-secondary text-sm tracking-wide hover:text-primary transition-colors"
           >
             Chi Nhánh
@@ -105,14 +105,14 @@ export default function Header() {
             Thực Đơn
           </Link>
           <Link
-            href="/#story"
+            href="/cau-chuyen"
             className="block text-secondary text-base"
             onClick={() => setMobileOpen(false)}
           >
             Câu Chuyện
           </Link>
           <Link
-            href="/#locations"
+            href="/chi-nhanh"
             className="block text-secondary text-base"
             onClick={() => setMobileOpen(false)}
           >
