@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { images } from "@/lib/images";
 import DishCarousel from "@/components/menu/DishCarousel";
-import BeefSubNav from "@/components/menu/BeefSubNav";
 import { beefDishes } from "@/lib/menuData";
 
 export default function BeefSection() {
@@ -47,9 +46,6 @@ export default function BeefSection() {
           </div>
         </div>
       </header>
-
-      {/* Sticky in-page section nav */}
-      <BeefSubNav />
 
       <div className="max-w-[1440px] mx-auto px-5 md:px-16 pt-12 md:pt-16 pb-[var(--spacing-section)] space-y-20 md:space-y-24">
         {/* Đại Tiệc Bò Than Hoa — Featured Banner */}
