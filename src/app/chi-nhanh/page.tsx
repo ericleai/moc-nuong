@@ -118,7 +118,7 @@ export default function BranchesPage() {
                 </div>
 
                 {/* Thông tin */}
-                <div className="p-8 md:p-12 lg:py-12 lg:pr-12 lg:pl-0">
+                <div className="p-8 md:p-12">
                   <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.25em] block mb-3">
                     {b.area}
                   </span>
