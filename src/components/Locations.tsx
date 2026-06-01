@@ -43,7 +43,7 @@ export default function Locations() {
         {locations.map((loc) => (
           <article
             key={loc.name}
-            className="group relative overflow-hidden rounded-3xl h-[400px] md:h-[560px] shadow-2xl cursor-pointer"
+            className="group relative overflow-hidden rounded-3xl h-[360px] md:h-[460px] shadow-2xl cursor-pointer"
           >
             <Image
               alt={`Chi nhánh ${loc.name} - ${loc.area}`}

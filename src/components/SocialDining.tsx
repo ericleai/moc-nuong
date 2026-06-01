@@ -8,9 +8,9 @@ export default function SocialDining() {
       className="bg-surface-container py-[var(--spacing-section)] relative"
     >
       <div className="max-w-[1440px] mx-auto px-5 md:px-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-20 items-center">
           <div className="relative group">
-            <div className="relative h-[400px] md:h-[600px] lg:h-[720px] rounded-3xl overflow-hidden shadow-2xl transition-transform duration-1000 group-hover:scale-[1.02]">
+            <div className="relative h-[360px] md:h-[480px] lg:h-[540px] rounded-3xl overflow-hidden shadow-2xl transition-transform duration-1000 group-hover:scale-[1.02]">
               <Image
                 alt="Văn hóa nhậu tại Mộc Nướng"
                 className="object-cover"

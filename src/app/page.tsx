@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import MenuCategories from "@/components/MenuCategories";
-import SignatureDishes from "@/components/SignatureDishes";
 import SocialDining from "@/components/SocialDining";
 import Features from "@/components/Features";
 import Offers from "@/components/Offers";
@@ -26,7 +25,6 @@ export default function Home() {
       <main>
         <Hero />
         <MenuCategories />
-        <SignatureDishes />
         <SocialDining />
         <Features />
         <Offers />
