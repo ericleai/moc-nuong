@@ -71,7 +71,7 @@ export default function StoryPage() {
       <Header />
       <main className="pt-20">
         {/* Hero */}
-        <section className="relative h-[58vh] md:h-[66vh] w-full flex items-center overflow-hidden">
+        <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.socialDining}
@@ -100,7 +100,7 @@ export default function StoryPage() {
               </p>
             </div>
           </div>
-        </section>
+        </header>
 
         {/* Khởi nguồn */}
         <section className="py-[var(--spacing-section)] px-5 md:px-16 max-w-[1440px] mx-auto">
@@ -126,7 +126,7 @@ export default function StoryPage() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 Khởi Nguồn
               </span>
-              <h2 className="text-3xl md:text-[40px] font-bold text-primary mb-8 leading-tight tracking-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-8 leading-tight tracking-tight">
                 Nơi Tất Cả Bắt Đầu
               </h2>
               <div className="space-y-5 text-on-surface/70 text-lg leading-relaxed font-light">
@@ -152,7 +152,7 @@ export default function StoryPage() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 The Artisan Spirit
               </span>
-              <h2 className="text-3xl md:text-[40px] font-bold leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
                 Triết Lý Của Mộc
               </h2>
             </div>
@@ -181,7 +181,7 @@ export default function StoryPage() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               Hành Trình
             </span>
-            <h2 className="text-3xl md:text-[40px] font-bold text-primary leading-tight tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary leading-tight tracking-tight">
               Những Cột Mốc Đáng Nhớ
             </h2>
           </div>
@@ -233,7 +233,7 @@ export default function StoryPage() {
           <div className="relative rounded-3xl overflow-hidden bg-primary text-white p-10 md:p-20 text-center">
             <div className="absolute top-0 right-0 w-96 h-96 bg-accent-rust/10 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3" />
             <div className="relative z-10 max-w-2xl mx-auto">
-              <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight tracking-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight">
                 Trở Thành Một Phần Của Câu Chuyện
               </h2>
               <p className="text-white/70 text-lg mb-10 leading-relaxed">

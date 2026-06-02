@@ -14,7 +14,7 @@ export default function BeefOverview() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
             The Grill Master&apos;s Selection
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
             Bò Nướng Thượng Hạng
           </h2>
         </div>

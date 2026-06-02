@@ -2,10 +2,19 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const navLinks = [
+  { href: "/menu", label: "Thực Đơn", match: (p: string) => p.startsWith("/menu") },
+  { href: "/cau-chuyen", label: "Câu Chuyện", match: (p: string) => p === "/cau-chuyen" },
+  { href: "/chi-nhanh", label: "Chi Nhánh", match: (p: string) => p === "/chi-nhanh" },
+  { href: "/#contact", label: "Liên Hệ", match: () => false },
+];
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 80);
@@ -30,30 +39,23 @@ export default function Header() {
         </Link>
 
         <div className="hidden md:flex items-center gap-10">
-          <Link
-            href="/menu"
-            className="text-primary font-semibold text-sm tracking-wide hover:text-accent-rust transition-colors"
-          >
-            Thực Đơn
-          </Link>
-          <Link
-            href="/cau-chuyen"
-            className="text-secondary text-sm tracking-wide hover:text-primary transition-colors"
-          >
-            Câu Chuyện
-          </Link>
-          <Link
-            href="/chi-nhanh"
-            className="text-secondary text-sm tracking-wide hover:text-primary transition-colors"
-          >
-            Chi Nhánh
-          </Link>
-          <Link
-            href="/#contact"
-            className="text-secondary text-sm tracking-wide hover:text-primary transition-colors"
-          >
-            Liên Hệ
-          </Link>
+          {navLinks.map((link) => {
+            const active = link.match(pathname);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={`text-sm tracking-wide transition-colors ${
+                  active
+                    ? "text-accent-rust font-semibold"
+                    : "text-secondary hover:text-primary"
+                }`}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
         </div>
 
         <div className="flex items-center gap-4">
@@ -97,27 +99,22 @@ export default function Header() {
 
       {mobileOpen && (
         <nav aria-label="Mobile navigation" className="md:hidden bg-surface border-t border-outline-variant/30 px-5 py-6 space-y-4">
-          <Link
-            href="/menu"
-            className="block text-primary font-semibold text-base"
-            onClick={() => setMobileOpen(false)}
-          >
-            Thực Đơn
-          </Link>
-          <Link
-            href="/cau-chuyen"
-            className="block text-secondary text-base"
-            onClick={() => setMobileOpen(false)}
-          >
-            Câu Chuyện
-          </Link>
-          <Link
-            href="/chi-nhanh"
-            className="block text-secondary text-base"
-            onClick={() => setMobileOpen(false)}
-          >
-            Chi Nhánh
-          </Link>
+          {navLinks.map((link) => {
+            const active = link.match(pathname);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={`block text-base ${
+                  active ? "text-accent-rust font-semibold" : "text-secondary"
+                }`}
+                onClick={() => setMobileOpen(false)}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
           <Link
             href="/#booking"
             className="block bg-primary text-white text-center py-3 rounded-full font-semibold"

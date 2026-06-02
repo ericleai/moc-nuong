@@ -14,7 +14,7 @@ export default function SeafoodOverview() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
             Deep Sea Essence
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
             Hải Sản Biển Khơi
           </h2>
         </div>

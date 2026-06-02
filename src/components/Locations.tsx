@@ -29,7 +29,7 @@ export default function Locations() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] mb-4 block">
             Our Spaces
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold text-primary tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary tracking-tight">
             Ghé Chơi Với Mộc Nướng
           </h2>
         </div>
@@ -64,7 +64,7 @@ export default function Locations() {
                 >
                   {loc.area}
                 </span>
-                <h3 className="text-3xl md:text-4xl text-white font-bold tracking-tight mb-2">
+                <h3 className="text-2xl md:text-3xl text-white font-bold tracking-tight mb-2">
                   {loc.name}
                 </h3>
                 <address className="text-white/60 text-base font-light not-italic">

@@ -29,7 +29,7 @@ export default function SignatureDishes() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-3">
             Tuyển Chọn Đặc Biệt
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold text-primary leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary leading-tight tracking-tight">
             Hương Vị Bản Địa
           </h2>
         </div>
@@ -101,7 +101,7 @@ export default function SignatureDishes() {
               <span className="inline-block px-3 py-1 bg-accent-rust text-[10px] font-bold uppercase tracking-widest rounded mb-3">
                 {dishes[1].tag}
               </span>
-              <h3 className="text-2xl font-bold mb-3 leading-tight tracking-tight">
+              <h3 className="text-2xl md:text-3xl font-bold mb-3 leading-tight tracking-tight">
                 {dishes[1].name}
               </h3>
               <p className="text-white/80 line-clamp-2 text-sm leading-relaxed">

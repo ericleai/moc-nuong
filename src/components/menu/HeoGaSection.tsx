@@ -31,7 +31,7 @@ export default function HeoGaSection() {
               <span className="inline-block py-1.5 px-4 mb-6 border border-accent-rust/30 bg-accent-rust/10 backdrop-blur-sm rounded-full text-accent-rust text-[10px] font-bold uppercase tracking-[0.25em]">
                 Artisan Collection
               </span>
-              <h1 className="text-[48px] md:text-[64px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
+              <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
                 Tuyển Tập <br />
                 Heo &amp; Gà Than Hoa
               </h1>
@@ -74,7 +74,7 @@ export default function HeoGaSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-4">
                 Featured Selection
               </span>
-              <h2 className="text-3xl md:text-[40px] font-bold mb-6 leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
                 Đại Tiệc Heo &amp; Gà
               </h2>
               <p className="text-white/70 text-base md:text-lg mb-8 leading-relaxed">
@@ -95,7 +95,7 @@ export default function HeoGaSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-4">
                 The Social Spirit
               </span>
-              <h2 className="text-3xl md:text-[40px] font-bold mb-6 leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
                 Nghệ Thuật <br />
                 Tẩm Ướp &amp; Nhậu
               </h2>
@@ -184,7 +184,7 @@ export default function HeoGaSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 The Artisan Spirit
               </span>
-              <h2 className="text-primary text-3xl md:text-[40px] leading-[1.1] mb-8 font-bold tracking-tight">
+              <h2 className="text-primary text-3xl md:text-4xl lg:text-5xl leading-[1.1] mb-8 font-bold tracking-tight">
                 Nghệ Thuật Từ <br />
                 Than Hoa &amp; Lửa Ấm
               </h2>

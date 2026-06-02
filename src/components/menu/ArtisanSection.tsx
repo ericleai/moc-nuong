@@ -51,7 +51,7 @@ export default function ArtisanSection() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               The Artisan Spirit
             </span>
-            <h2 className="text-3xl md:text-[40px] lg:text-5xl leading-[1.1] text-primary mb-8 font-bold tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl leading-[1.1] text-primary mb-8 font-bold tracking-tight">
               Nghệ Thuật Từ
               <br />
               Than Hoa &amp; Lửa Ấm

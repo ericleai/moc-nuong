@@ -62,7 +62,7 @@ export default function DishCarousel({
               {eyebrow}
             </span>
           )}
-          <h2 className={`text-2xl md:text-[32px] font-bold leading-tight tracking-tight ${headingColor}`}>
+          <h2 className={`text-2xl md:text-3xl font-bold leading-tight tracking-tight ${headingColor}`}>
             {title}
           </h2>
         </div>

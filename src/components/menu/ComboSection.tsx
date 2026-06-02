@@ -86,7 +86,7 @@ export default function ComboSection() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-3">
             Tuyển Chọn Đặc Biệt
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold text-primary leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary leading-tight tracking-tight">
             Combo Trứ Danh
           </h2>
           <p className="mt-4 text-secondary text-base">

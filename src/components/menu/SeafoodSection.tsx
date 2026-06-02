@@ -12,7 +12,7 @@ export default function SeafoodSection() {
       className="bg-primary text-white scroll-mt-40"
     >
       {/* Immersive Seafood Hero */}
-      <div className="relative h-[55vh] md:h-[68vh] w-full flex items-center overflow-hidden">
+      <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             alt="Hải sản tươi sống, lẩu hải sản và rau xanh trên bàn quán nướng Việt tại Mộc Nướng"
@@ -30,7 +30,7 @@ export default function SeafoodSection() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               Deep Sea Essence
             </span>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8 tracking-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
               Hải Sản Nướng <br />
               Than Hoa Tươi Sống
             </h1>
@@ -40,7 +40,7 @@ export default function SeafoodSection() {
             </p>
           </div>
         </div>
-      </div>
+      </header>
 
       <MenuNav />
 
@@ -65,7 +65,7 @@ export default function SeafoodSection() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.2em] block mb-4">
               Signature Seafood Feast
             </span>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6 leading-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
               Mâm Hải Sản <br />
               Mộc Biệt Đãi
             </h2>
@@ -92,7 +92,7 @@ export default function SeafoodSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 Artisan Charcoal Grill
               </span>
-              <h2 className="text-3xl md:text-4xl font-bold mb-8 leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 leading-tight">
                 Vũ Điệu Của Lửa
                 <br />
                 & Biển Cả

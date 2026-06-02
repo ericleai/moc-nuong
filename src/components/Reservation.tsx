@@ -26,7 +26,7 @@ export default function Reservation() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
             Đặt Bàn
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold leading-tight mb-6">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6">
             Giữ Chỗ <br />
             Tại Mộc
           </h2>

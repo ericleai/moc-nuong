@@ -77,7 +77,7 @@ export default function BranchesPage() {
       <Header />
       <main className="pt-20">
         {/* Hero */}
-        <section className="relative h-[54vh] md:h-[62vh] w-full flex items-center overflow-hidden">
+        <header className="relative h-[60vh] md:h-[68vh] w-full flex items-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.locationSaigon}
@@ -105,7 +105,7 @@ export default function BranchesPage() {
               </p>
             </div>
           </div>
-        </section>
+        </header>
 
         {/* Danh sách chi nhánh */}
         <section className="py-[var(--spacing-section)] px-5 md:px-16 max-w-[1440px] mx-auto">
@@ -113,7 +113,7 @@ export default function BranchesPage() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               Hệ Thống Chi Nhánh
             </span>
-            <h2 className="text-3xl md:text-[40px] font-bold text-primary leading-tight tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary leading-tight tracking-tight">
               Tìm Mộc Gần Bạn
             </h2>
           </div>
@@ -149,7 +149,7 @@ export default function BranchesPage() {
                   <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.25em] block mb-3">
                     {b.area}
                   </span>
-                  <h3 className="text-2xl md:text-4xl font-bold text-primary mb-6 tracking-tight">
+                  <h3 className="text-2xl md:text-3xl font-bold text-primary mb-6 tracking-tight">
                     {b.name}
                   </h3>
 
@@ -206,7 +206,7 @@ export default function BranchesPage() {
           <div className="relative rounded-3xl overflow-hidden bg-primary text-white p-10 md:p-20 text-center">
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent-rust/10 rounded-full blur-[120px] -translate-x-1/3 translate-y-1/3" />
             <div className="relative z-10 max-w-2xl mx-auto">
-              <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight tracking-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight">
                 Giữ Chỗ Tại Mộc
               </h2>
               <p className="text-white/70 text-lg mb-10 leading-relaxed">

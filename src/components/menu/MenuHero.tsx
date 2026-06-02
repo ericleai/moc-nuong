@@ -20,7 +20,7 @@ export default function MenuHero() {
           <span className="inline-block py-1.5 px-4 border border-white/20 rounded-full text-[10px] font-bold uppercase tracking-[0.25em] mb-6 bg-white/5 backdrop-blur-sm">
             Nghệ Thuật Nướng Than Hoa
           </span>
-          <h1 className="text-[52px] md:text-[64px] font-bold leading-[1.05] tracking-tight mb-6">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6">
             Thực Đơn
             <br />
             Mộc Nướng

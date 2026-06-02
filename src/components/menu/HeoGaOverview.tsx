@@ -14,7 +14,7 @@ export default function HeoGaOverview() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
             Artisan Collection
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold text-primary leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary leading-tight tracking-tight">
             Heo &amp; Gà Than Hoa
           </h2>
         </div>

@@ -30,7 +30,7 @@ export default function BeefSection() {
             <span className="inline-block py-1.5 px-4 mb-6 border border-accent-rust/30 bg-accent-rust/10 backdrop-blur-sm rounded-full text-accent-rust text-[10px] font-bold uppercase tracking-[0.25em]">
               Artisan Beef Experience
             </span>
-            <h1 className="text-[40px] md:text-[56px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
               Bò Nướng Than Hoa Thượng Hạng
             </h1>
             <p className="text-white/85 text-base md:text-lg leading-relaxed mb-10 max-w-xl">
@@ -62,7 +62,7 @@ export default function BeefSection() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/40 to-transparent flex items-center p-8 md:p-20">
             <div className="max-w-md">
-              <h2 className="text-3xl md:text-5xl font-bold mb-4 leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
                 Đại Tiệc Bò Than Hoa
               </h2>
               <p className="text-white/70 text-base md:text-lg mb-8 leading-relaxed">
@@ -102,7 +102,7 @@ export default function BeefSection() {
                 <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-2">
                   Social Dining
                 </span>
-                <h2 className="text-2xl md:text-4xl font-bold mb-3 leading-tight">
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 leading-tight">
                   Combo Bò &amp; Bia
                 </h2>
                 <p className="text-white/70 text-sm md:text-base leading-relaxed">
@@ -147,7 +147,7 @@ export default function BeefSection() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
               The Art of Fire
             </span>
-            <h2 className="text-3xl md:text-[40px] leading-[1.1] mb-8 font-bold tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl leading-[1.1] mb-8 font-bold tracking-tight">
               Nghệ Thuật Từ <br />
               Than Hoa &amp; Lửa Ấm
             </h2>

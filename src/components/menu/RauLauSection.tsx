@@ -31,7 +31,7 @@ export default function RauLauSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 Thanh Tao &amp; Cân Bằng
               </span>
-              <h1 className="text-[36px] md:text-[56px] font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
+              <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6 drop-shadow-sm">
                 Rau Rừng &amp; Lẩu Nóng <br />
                 Than Hoa
               </h1>
@@ -76,7 +76,7 @@ export default function RauLauSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 Balancing the Palate
               </span>
-              <h2 className="text-3xl md:text-[40px] font-bold mb-8 leading-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 leading-tight">
                 Nghệ Thuật Cân Bằng Vị Giác
               </h2>
               <div className="space-y-5 text-white/70 text-base md:text-lg max-w-lg leading-relaxed">
@@ -165,7 +165,7 @@ export default function RauLauSection() {
               <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
                 The Artisan Spirit
               </span>
-              <h2 className="text-primary text-3xl md:text-[40px] leading-[1.1] mb-8 font-bold tracking-tight">
+              <h2 className="text-primary text-3xl md:text-4xl lg:text-5xl leading-[1.1] mb-8 font-bold tracking-tight">
                 Nghệ Thuật Từ <br />
                 Than Hoa &amp; Lửa Ấm
               </h2>

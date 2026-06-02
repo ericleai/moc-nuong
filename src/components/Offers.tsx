@@ -37,7 +37,7 @@ export default function Offers() {
           <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-4">
             Ưu Đãi &amp; Sự Kiện
           </span>
-          <h2 className="text-3xl md:text-[40px] font-bold leading-tight tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
             Đặc Quyền Cho Khách Nhà Mộc
           </h2>
           <p className="text-white/60 max-w-xl mx-auto mt-4 leading-relaxed">

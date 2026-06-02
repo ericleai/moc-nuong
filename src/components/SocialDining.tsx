@@ -33,7 +33,7 @@ export default function SocialDining() {
             <span className="text-accent-rust text-[10px] font-bold uppercase tracking-[0.3em] block mb-6">
               Văn Hóa Nhậu
             </span>
-            <h2 className="text-3xl md:text-[40px] lg:text-5xl font-bold text-primary mb-8 leading-tight tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-8 leading-tight tracking-tight">
               Vui Như Hội — <br />
               Say Như Tình
             </h2>
