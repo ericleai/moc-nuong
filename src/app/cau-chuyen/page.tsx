@@ -93,7 +93,7 @@ export default function StoryPage() {
                 Câu Chuyện <br />
                 Bên Bếp Than Hồng
               </h1>
-              <p className="text-lg md:text-xl text-white/85 max-w-xl leading-relaxed">
+              <p className="text-base md:text-lg text-white/85 max-w-xl leading-relaxed">
                 Từ một góc bếp nhỏ ven đường đến nghệ thuật nướng Artisan, Mộc
                 Nướng giữ trọn một niềm tin: lửa than hồng đánh thức hương vị
                 nguyên bản và kết nối những tâm hồn.
@@ -129,7 +129,7 @@ export default function StoryPage() {
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-8 leading-tight tracking-tight">
                 Nơi Tất Cả Bắt Đầu
               </h2>
-              <div className="space-y-5 text-on-surface/70 text-lg leading-relaxed font-light">
+              <div className="space-y-5 text-on-surface/70 text-base md:text-lg leading-relaxed font-light">
                 <p>
                   Mộc Nướng ra đời từ tình yêu giản dị với những buổi tối quây
                   quần bên bếp than. Ngọn lửa hồng, miếng thịt xèo xèo cháy cạnh
@@ -236,7 +236,7 @@ export default function StoryPage() {
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight">
                 Trở Thành Một Phần Của Câu Chuyện
               </h2>
-              <p className="text-white/70 text-lg mb-10 leading-relaxed">
+              <p className="text-white/70 text-base md:text-lg mb-10 leading-relaxed">
                 Ghé Mộc Nướng để viết tiếp chương tiếp theo cùng chúng tôi — bên
                 bếp than hồng, ly bia mát và những người bạn hiền.
               </p>

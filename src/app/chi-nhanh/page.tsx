@@ -99,7 +99,7 @@ export default function BranchesPage() {
                 Ghé Chơi Với <br />
                 Mộc Nướng
               </h1>
-              <p className="text-lg md:text-xl text-white/85 max-w-xl leading-relaxed">
+              <p className="text-base md:text-lg text-white/85 max-w-xl leading-relaxed">
                 Từ con hẻm rôm rả Sài Gòn đến góc phố cổ trầm mặc Hà Nội — mỗi
                 không gian là một bản sắc riêng hòa quyện cùng khói than.
               </p>
@@ -209,7 +209,7 @@ export default function BranchesPage() {
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight">
                 Giữ Chỗ Tại Mộc
               </h2>
-              <p className="text-white/70 text-lg mb-10 leading-relaxed">
+              <p className="text-white/70 text-base md:text-lg mb-10 leading-relaxed">
                 Để chúng tôi chuẩn bị bếp than hồng và những miếng thịt tươi ngon
                 nhất đón chào bạn.
               </p>
